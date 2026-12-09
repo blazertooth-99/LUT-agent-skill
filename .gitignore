@@ -1,0 +1,3 @@
+# Ignore LUT pack folders (distributed via compressed archive)
+LUT_Pack_Rec709/
+LUT_Pack_2_Rec709/

@@ -1,24 +1,14 @@
 # LUT Agent Skill & Rec.709 Creative LUT Pack
 
-Repository ini berisi dua hal: agent skill `creative-lut-rec709` untuk membuat dan memodifikasi 3D LUT `.cube` baru, serta paket siap pakai berisi 143 LUT (23 look) untuk DaVinci Resolve yang bekerja setelah node CST Out ke Rec.709 atau sRGB.
+Repository ini berisi dua hal: agent skill `creative-lut-rec709` untuk membuat dan memodifikasi 3D LUT `.cube` baru, serta paket siap pakai berisi **244 LUT** (**36 folder**) dalam dua pack (`LUT_Pack_Rec709` dan `LUT_Pack_2_Rec709`) untuk DaVinci Resolve yang bekerja setelah node CST Out ke Rec.709 atau sRGB.
 
-![LUT Count](https://img.shields.io/badge/LUTs-143%20files-111827?style=flat-square)
-![Looks](https://img.shields.io/badge/Looks-23%20folders-1f2937?style=flat-square)
-![Format](https://img.shields.io/badge/Format-.cube%2033--point-0f766e?style=flat-square)
+![LUT Count](https://img.shields.io/badge/LUTs-244%20files-111827?style=flat-square)
+![Looks](https://img.shields.io/badge/Folders-36%20packs-1f2937?style=flat-square)
+![Format](https://img.shields.io/badge/Format-.cube%2033%20%26%2065--point-0f766e?style=flat-square)
 ![Color Space](https://img.shields.io/badge/Target-Rec.709%20%2F%20sRGB-b45309?style=flat-square)
 ![Runtime](https://img.shields.io/badge/Generator-Node.js%2018%2B-374151?style=flat-square)
 
-[Tentang Skill](#tentang-skill) · [Kegunaan Skill](#kegunaan-skill) · [Instalasi Skill](#instalasi-skill) · [Tentang LUT Pack](#tentang-lut-pack) · [Kategori LUT](#kategori-lut) · [Cara Pasang di DaVinci Resolve](#cara-pasang-di-davinci-resolve-after-cst-out)
-
----
-
-### Cuplikan Preview Pack
-
-Setiap look di dalam pack sudah dilengkapi contact sheet di folder [`LUT_Pack_Rec709/_Previews/`](LUT_Pack_Rec709/_Previews/) yang menampilkan ColorChecker, rentang warna kulit, gradasi abu-abu, dan sapuan hue untuk setiap varian.
-
-| Kodachrome 64 (6 varian) | Fujifilm Simulations (11 simulasi) |
-| :---: | :---: |
-| ![Preview Kodachrome 64](LUT_Pack_Rec709/_Previews/01_Kodachrome_64.png) | ![Preview Fujifilm Simulations](LUT_Pack_Rec709/_Previews/23_Fujifilm_Simulations.png) |
+[Tentang Skill](#tentang-skill) · [Kegunaan Skill](#kegunaan-skill) · [Instalasi Skill](#instalasi-skill) · [Tentang LUT Pack](#tentang-lut-pack) · [Pack 1: LUT_Pack_Rec709](#pack-1-lut_pack_rec709) · [Pack 2: LUT_Pack_2_Rec709](#pack-2-lut_pack_2_rec709) · [Cara Pasang di DaVinci Resolve](#cara-pasang-di-davinci-resolve-after-cst-out)
 
 ---
 
@@ -101,18 +91,26 @@ npm install sharp
 
 ## Tentang LUT Pack
 
-Selain skill generator, repositori ini sudah menyertakan hasil build lengkap siap pakai di folder [`LUT_Pack_Rec709/`](LUT_Pack_Rec709/) dan arsip unduhan tunggal [`LUT_Pack_Rec709.zip`](LUT_Pack_Rec709.zip) (69.9 MB).
+Selain skill generator, repositori ini menyertakan arsip unduhan tunggal [`LUT_Pack_Rec709_All.rar`](LUT_Pack_Rec709_All.rar) (**83.7 MB**, RAR5 solid) yang berisi kedua paket LUT siap pakai: `LUT_Pack_Rec709` dan `LUT_Pack_2_Rec709`. Kedua folder hasil ekstrak dimasukkan ke `.gitignore` agar repositori tetap ringan.
 
 | Spesifikasi | Detail |
 | :--- | :--- |
-| Jumlah total | 143 file `.cube` dalam 23 folder look |
-| Resolusi grid | 33x33x33 (standar look DaVinci Resolve) |
+| Arsip unduhan | [`LUT_Pack_Rec709_All.rar`](LUT_Pack_Rec709_All.rar) (83.7 MB) |
+| Jumlah total | **244 file `.cube`** dalam **36 folder** (Pack 1: 143 LUT / 23 folder · Pack 2: 101 LUT / 13 folder) |
+| Resolusi grid | 33x33x33 (standar look DaVinci Resolve) & sebagian 65x65x65 di `13_ThreadLUT` |
 | Domain | `0.0` sampai `1.0` |
 | Input & output | Display-referred Rec.709 Gamma 2.4 atau sRGB |
 | Posisi di node tree | Setelah node CST Out |
 | Interpolasi disarankan | Tetrahedral |
 
-Untuk folder `01` hingga `22`, setiap look membawa **6 variasi**:
+> [!NOTE]
+> Karena format `.cube` tidak memiliki informasi spasial, efek seperti film grain, halation, dan vignette perlu ditambahkan melalui efek bawaan DaVinci Resolve setelah node LUT.
+
+---
+
+## Pack 1: `LUT_Pack_Rec709`
+
+Pack pertama berisi **143 file `.cube`** dalam **23 folder look** yang dibangun dari generator `creative-lut-rec709`. Untuk folder `01` hingga `22`, setiap look membawa **6 variasi**:
 
 1. `01_Standard` sebagai karakter utama (100%).
 2. `02_Soft` pada kekuatan 60%, cocok untuk footage yang sudah kontras atau terang.
@@ -121,60 +119,51 @@ Untuk folder `01` hingga `22`, setiap look membawa **6 variasi**:
 
 Folder `23_Fujifilm_Simulations` berdiri sendiri dengan **11 simulasi film** berbeda dalam satu tempat.
 
-> [!NOTE]
-> Semua resep dalam pack ini ditulis ulang dari nol berdasarkan deskripsi karakter masing-masing look dan bukan salinan dari file LUT pihak ketiga. Karena format `.cube` tidak memiliki informasi spasial, efek seperti film grain, halation, dan vignette perlu ditambahkan melalui efek bawaan DaVinci Resolve setelah node LUT.
-
----
-
-## Kategori LUT
-
-Ke-23 folder look dibagi ke dalam 5 kategori supaya lebih mudah memilih titik awal sesuai jenis footage.
-
 ### 1. Film Emulation & Analog
 
-| Folder | Karakter Utama | Variasi Tersedia | Preview |
-| :--- | :--- | :--- | :--- |
-| [`01_Kodachrome_64`](LUT_Pack_Rec709/01_Kodachrome_64/) | Slide film kontras padat, merah dan kuning kuat, langit biru dalam | Standard, Soft, Strong, Warm Sun, Faded Slide, Deep Blue Sky | [Lihat](LUT_Pack_Rec709/_Previews/01_Kodachrome_64.png) |
-| [`03_Portra_400`](LUT_Pack_Rec709/03_Portra_400/) | Kontras lembut, skin tone peach, highlight pastel, hijau zaitun | Standard, Soft, Strong, Overexposed +1, Cool Shade, Golden | [Lihat](LUT_Pack_Rec709/_Previews/03_Portra_400.png) |
-| [`04_Portra_800`](LUT_Pack_Rec709/04_Portra_800/) | Lebih hangat dan jenuh dari Portra 400 dengan shadow ke arah teal | Standard, Soft, Strong, Low Light, Pushed +1, Warm Wedding | [Lihat](LUT_Pack_Rec709/_Previews/04_Portra_800.png) |
-| [`11_Lomography`](LUT_Pack_Rec709/11_Lomography/) | Cross-process jenuh, highlight kuning kehijauan, shadow biru | Standard, Soft, Strong, Redscale, Purple Chrome, X-Pro Green | [Lihat](LUT_Pack_Rec709/_Previews/11_Lomography.png) |
-| [`12_Kodak_Portra_Standard`](LUT_Pack_Rec709/12_Kodak_Portra_Standard/) | Highlight emas hangat, hitam sedikit terangkat, hijau lembut | Standard, Soft, Strong, Faded, Sunny, Cool | [Lihat](LUT_Pack_Rec709/_Previews/12_Kodak_Portra_Standard.png) |
-| [`13_Elite_Chrome`](LUT_Pack_Rec709/13_Elite_Chrome/) | Slide E-6 cerah dan netral dingin dengan biru dan hijau kuat | Standard, Soft, Strong, Warm Chrome, Vivid Nature, Cross Chrome | [Lihat](LUT_Pack_Rec709/_Previews/13_Elite_Chrome.png) |
-| [`17_Vintage_Fox`](LUT_Pack_Rec709/17_Vintage_Fox/) | Retro hangat, shadow milky, highlight kekuningan pudar | Standard, Soft, Strong, 70s Sepia, Faded Polaroid, Rusty Orange | [Lihat](LUT_Pack_Rec709/_Previews/17_Vintage_Fox.png) |
-| [`18_Fast_Film`](LUT_Pack_Rec709/18_Fast_Film/) | Nuansa film ISO tinggi, kontras kasar, hitam terangkat kehijauan | Standard, Soft, Strong, Pushed, Low Light Cool, Doc Neutral | [Lihat](LUT_Pack_Rec709/_Previews/18_Fast_Film.png) |
+| Folder | Karakter Utama | Variasi Tersedia |
+| :--- | :--- | :--- |
+| `01_Kodachrome_64` | Slide film kontras padat, merah dan kuning kuat, langit biru dalam | Standard, Soft, Strong, Warm Sun, Faded Slide, Deep Blue Sky |
+| `03_Portra_400` | Kontras lembut, skin tone peach, highlight pastel, hijau zaitun | Standard, Soft, Strong, Overexposed +1, Cool Shade, Golden |
+| `04_Portra_800` | Lebih hangat dan jenuh dari Portra 400 dengan shadow ke arah teal | Standard, Soft, Strong, Low Light, Pushed +1, Warm Wedding |
+| `11_Lomography` | Cross-process jenuh, highlight kuning kehijauan, shadow biru | Standard, Soft, Strong, Redscale, Purple Chrome, X-Pro Green |
+| `12_Kodak_Portra_Standard` | Highlight emas hangat, hitam sedikit terangkat, hijau lembut | Standard, Soft, Strong, Faded, Sunny, Cool |
+| `13_Elite_Chrome` | Slide E-6 cerah dan netral dingin dengan biru dan hijau kuat | Standard, Soft, Strong, Warm Chrome, Vivid Nature, Cross Chrome |
+| `17_Vintage_Fox` | Retro hangat, shadow milky, highlight kekuningan pudar | Standard, Soft, Strong, 70s Sepia, Faded Polaroid, Rusty Orange |
+| `18_Fast_Film` | Nuansa film ISO tinggi, kontras kasar, hitam terangkat kehijauan | Standard, Soft, Strong, Pushed, Low Light Cool, Doc Neutral |
 
 ### 2. Cinematic & Narrative
 
-| Folder | Karakter Utama | Variasi Tersedia | Preview |
-| :--- | :--- | :--- | :--- |
-| [`07_Filmmaker`](LUT_Pack_Rec709/07_Filmmaker/) | Look naratif seimbang, roll-off highlight halus, split teal-hangat tipis | Standard, Soft, Strong, Teal Orange, Warm Drama, Neutral Clean | [Lihat](LUT_Pack_Rec709/_Previews/07_Filmmaker.png) |
-| [`09_Road_Runner`](LUT_Pack_Rec709/09_Road_Runner/) | Kontras agresif, warna vivid, hitam tajam untuk aksi dan otomotif | Standard, Soft, Strong, Asphalt, Sunset Drive, Night Neon | [Lihat](LUT_Pack_Rec709/_Previews/09_Road_Runner.png) |
-| [`14_Brooklyn`](LUT_Pack_Rec709/14_Brooklyn/) | Urban dingin bernuansa beton, warna hangat diredam kecuali kulit | Standard, Soft, Strong, Concrete, Night Street, Warm Brick | [Lihat](LUT_Pack_Rec709/_Previews/14_Brooklyn.png) |
-| [`15_Hollywood`](LUT_Pack_Rec709/15_Hollywood/) | Blockbuster teal dan orange, kontras kuat, highlight membulat | Standard, Soft, Strong, Action Blockbuster, Drama Desat, Golden Epic | [Lihat](LUT_Pack_Rec709/_Previews/15_Hollywood.png) |
-| [`19_Dusk`](LUT_Pack_Rec709/19_Dusk/) | Nuansa senja, biru bergeser ke ungu, magenta halus, kulit tetap hangat | Standard, Soft, Strong, Blue Hour, Pink Dusk, Night Fall | [Lihat](LUT_Pack_Rec709/_Previews/19_Dusk.png) |
+| Folder | Karakter Utama | Variasi Tersedia |
+| :--- | :--- | :--- |
+| `07_Filmmaker` | Look naratif seimbang, roll-off highlight halus, split teal-hangat tipis | Standard, Soft, Strong, Teal Orange, Warm Drama, Neutral Clean |
+| `09_Road_Runner` | Kontras agresif, warna vivid, hitam tajam untuk aksi dan otomotif | Standard, Soft, Strong, Asphalt, Sunset Drive, Night Neon |
+| `14_Brooklyn` | Urban dingin bernuansa beton, warna hangat diredam kecuali kulit | Standard, Soft, Strong, Concrete, Night Street, Warm Brick |
+| `15_Hollywood` | Blockbuster teal dan orange, kontras kuat, highlight membulat | Standard, Soft, Strong, Action Blockbuster, Drama Desat, Golden Epic |
+| `19_Dusk` | Nuansa senja, biru bergeser ke ungu, magenta halus, kulit tetap hangat | Standard, Soft, Strong, Blue Hour, Pink Dusk, Night Fall |
 
 ### 3. Portrait, Fashion & Lifestyle
 
-| Folder | Karakter Utama | Variasi Tersedia | Preview |
-| :--- | :--- | :--- | :--- |
-| [`02_Palm_Springs`](LUT_Pack_Rec709/02_Palm_Springs/) | Cerah penuh cahaya matahari, langit cyan, warna tanah hangat | Standard, Soft, Strong, Pastel, Golden Hour, Pool Teal | [Lihat](LUT_Pack_Rec709/_Previews/02_Palm_Springs.png) |
-| [`05_Fashion_Film`](LUT_Pack_Rec709/05_Fashion_Film/) | Editorial kontras tajam, kulit cerah menonjol, warna latar ditahan | Standard, Soft, Strong, Cool Editorial, Warm Glow, Muted | [Lihat](LUT_Pack_Rec709/_Previews/05_Fashion_Film.png) |
-| [`06_Nomad`](LUT_Pack_Rec709/06_Nomad/) | Travel film bernuansa bumi, hijau zaitun, biru berdebu | Standard, Soft, Strong, Desert, Highland, Dusty Matte | [Lihat](LUT_Pack_Rec709/_Previews/06_Nomad.png) |
-| [`08_Portrait_160`](LUT_Pack_Rec709/08_Portrait_160/) | Kontras rendah, warna kulit natural, highlight aman dari clipping | Standard, Soft, Strong, Bright Airy, Studio Neutral, Warm Skin | [Lihat](LUT_Pack_Rec709/_Previews/08_Portrait_160.png) |
-| [`20_Portrait`](LUT_Pack_Rec709/20_Portrait/) | Fokus pada kulit cerah dan lembut dengan latar belakang tenang | Standard, Soft, Strong, Bright Clean, Warm Golden, Moody Portrait | [Lihat](LUT_Pack_Rec709/_Previews/20_Portrait.png) |
+| Folder | Karakter Utama | Variasi Tersedia |
+| :--- | :--- | :--- |
+| `02_Palm_Springs` | Cerah penuh cahaya matahari, langit cyan, warna tanah hangat | Standard, Soft, Strong, Pastel, Golden Hour, Pool Teal |
+| `05_Fashion_Film` | Editorial kontras tajam, kulit cerah menonjol, warna latar ditahan | Standard, Soft, Strong, Cool Editorial, Warm Glow, Muted |
+| `06_Nomad` | Travel film bernuansa bumi, hijau zaitun, biru berdebu | Standard, Soft, Strong, Desert, Highland, Dusty Matte |
+| `08_Portrait_160` | Kontras rendah, warna kulit natural, highlight aman dari clipping | Standard, Soft, Strong, Bright Airy, Studio Neutral, Warm Skin |
+| `20_Portrait` | Fokus pada kulit cerah dan lembut dengan latar belakang tenang | Standard, Soft, Strong, Bright Clean, Warm Golden, Moody Portrait |
 
 ### 4. Moody, Stylized & Social Aesthetic
 
-| Folder | Karakter Utama | Variasi Tersedia | Preview |
-| :--- | :--- | :--- | :--- |
-| [`10_Moody_Aqua`](LUT_Pack_Rec709/10_Moody_Aqua/) | Dingin ke arah aqua, hijau diredam, eksposur turun tipis, matte halus | Standard, Soft, Strong, Deep Ocean, Mint Fade, Warm Skin Aqua | [Lihat](LUT_Pack_Rec709/_Previews/10_Moody_Aqua.png) |
-| [`16_Creatives`](LUT_Pack_Rec709/16_Creatives/) | Art-house pudar, shadow indigo, highlight peach, hijau lembut | Standard, Soft, Strong, Pastel Dream, Indie Teal, Magenta Mood | [Lihat](LUT_Pack_Rec709/_Previews/16_Creatives.png) |
-| [`21_Lightroom_Aesthetic`](LUT_Pack_Rec709/21_Lightroom_Aesthetic/) | Matte terang ala preset Instagram, pastel hangat, hijau pudar | Standard, Soft, Strong, Cream Beige, Clean White, Peach Pastel | [Lihat](LUT_Pack_Rec709/_Previews/21_Lightroom_Aesthetic.png) |
-| [`22_Dark_Aesthetic`](LUT_Pack_Rec709/22_Dark_Aesthetic/) | Gelap dan moody, highlight diredam, warna desaturasi dengan kulit hangat | Standard, Soft, Strong, Dark Teal, Dark Brown, Noir | [Lihat](LUT_Pack_Rec709/_Previews/22_Dark_Aesthetic.png) |
+| Folder | Karakter Utama | Variasi Tersedia |
+| :--- | :--- | :--- |
+| `10_Moody_Aqua` | Dingin ke arah aqua, hijau diredam, eksposur turun tipis, matte halus | Standard, Soft, Strong, Deep Ocean, Mint Fade, Warm Skin Aqua |
+| `16_Creatives` | Art-house pudar, shadow indigo, highlight peach, hijau lembut | Standard, Soft, Strong, Pastel Dream, Indie Teal, Magenta Mood |
+| `21_Lightroom_Aesthetic` | Matte terang ala preset Instagram, pastel hangat, hijau pudar | Standard, Soft, Strong, Cream Beige, Clean White, Peach Pastel |
+| `22_Dark_Aesthetic` | Gelap dan moody, highlight diredam, warna desaturasi dengan kulit hangat | Standard, Soft, Strong, Dark Teal, Dark Brown, Noir |
 
 ### 5. Fujifilm Film Simulations
 
-Folder [`23_Fujifilm_Simulations`](LUT_Pack_Rec709/23_Fujifilm_Simulations/) ([Preview sheet](LUT_Pack_Rec709/_Previews/23_Fujifilm_Simulations.png)) berisi 11 simulasi terpisah:
+Folder `23_Fujifilm_Simulations` berisi 11 simulasi terpisah:
 
 | # | File | Karakter |
 | :---: | :--- | :--- |
@@ -190,16 +179,66 @@ Folder [`23_Fujifilm_Simulations`](LUT_Pack_Rec709/23_Fujifilm_Simulations/) ([P
 | 10 | `Fujifilm_10_Reala_Ace.cube` | Reproduksi warna netral dan seimbang dengan sedikit kehangatan kulit |
 | 11 | `Fujifilm_11_Acros_Mono.cube` | Hitam putih berkarakter dengan kontras padat dan channel mix halus |
 
+---
+
+## Pack 2: `LUT_Pack_2_Rec709`
+
+Pack tambahan ini berisi **101 file `.cube`** yang dikelompokkan ke dalam **13 folder kategori**, mencakup estetika modern media sosial, kamera CCD/digicam, simulasi Dazzcam & Fujifilm, preset kafe/travel/portrait/landscape, look sinematik viral, serta koleksi `13_ThreadLUT` (`Thread_*.cube`).
+
+| # | Folder | Jumlah | Daftar LUT / Karakter |
+| :---: | :--- | :---: | :--- |
+| 01 | `01_Dark_Aesthetic` | 5 | `Cyber_Neon_Night_709`, `Dark_Academia_709`, `Dark_Mono_Cinematic_709`, `Dark_Noir_Teal_709`, `Midnight_Blue_709` |
+| 02 | `02_Dazzcam_Inspired` | 4 | `Dazz_135_NS_709`, `Dazz_CCD_Flash_709`, `Dazz_Classic_D_709`, `Dazz_Night_Pop_709` |
+| 03 | `03_Fuji_Film_Inspired` | 6 | `Fuji_Classic_Neg_709`, `Fuji_Eterna_Cinema_709`, `Fuji_Pro_400H_Pastel_709`, `Fuji_Provia_Natural_709`, `Fuji_Superia_400_709`, `Fuji_Velvia_Vivid_709` |
+| 04 | `04_Digicam` | 4 | `Digicam_CCD_2005_709`, `Digicam_Compact_Cool_709`, `Digicam_Flash_Snapshot_709`, `Digicam_Y2K_Soft_709` |
+| 05 | `05_Moody_Grain` | 4 | `Moody_Blue_Hour_709`, `Moody_Desat_Matte_709`, `Moody_Forest_709`, `Moody_Warm_Ember_709` |
+| 06 | `06_Cozy_Cafe` | 5 | `Brown_Sugar_Film_709`, `Creamy_Matcha_709`, `Golden_Hour_Cafe_709`, `Rainy_Cafe_Window_709`, `Warm_Latte_709` |
+| 07 | `07_Retro` | 4 | `Retro_70s_Sunburn_709`, `Retro_80s_Kodachrome_709`, `Retro_90s_Polaroid_709`, `Retro_Faded_Magenta_709` |
+| 08 | `08_Vintage` | 4 | `Vintage_Kodak_Gold_200_709`, `Vintage_Old_Photograph_709`, `Vintage_Portra_Fade_709`, `Vintage_Sepia_Warm_709` |
+| 09 | `09_Portrait_Preset` | 6 | `Portrait_Bright_Airy_709`, `Portrait_Cinematic_Skin_709`, `Portrait_Clean_Natural_709`, `Portrait_Moody_Teal_Orange_709`, `Portrait_Soft_Pastel_Matte_709`, `Portrait_Warm_Glow_709` |
+| 10 | `10_Landscape` | 6 | `Landscape_Autumn_Warm_709`, `Landscape_Golden_Hour_709`, `Landscape_Misty_Forest_709`, `Landscape_Moody_Mountain_709`, `Landscape_Tropical_Ocean_709`, `Landscape_Vivid_Nature_709` |
+| 11 | `11_Travel` | 6 | `Travel_Bali_Tropical_709`, `Travel_City_Night_Lights_709`, `Travel_Mediterranean_Sun_709`, `Travel_Nordic_Cool_709`, `Travel_Vibrant_Journal_709`, `Travel_Warm_Film_Diary_709` |
+| 12 | `12_Cinematic_Viral` | 12 | `Aesthetic_Sunset_Orange_Pink_709`, `Aesthetic_Vlog_Clean_Bright_709`, `Cine_Bleach_Bypass_709`, `Cine_Film_Noir_BW_709`, `Cine_Golden_Hollywood_709`, `Cine_Green_Teal_Sci_Fi_709`, `Cine_Kodak_Vision_Warm_709`, `Cine_Matte_Fade_709`, `Cine_Neon_Noir_Night_709`, `Cine_Netflix_Moody_709`, `Cine_Pastel_Symmetry_709`, `Cine_Teal_Orange_Blockbuster_709` |
+| 13 | `13_ThreadLUT` | 35 | Koleksi 35 LUT `Thread_*.cube` (termasuk `Thread_airy`, `Thread_daylight neutral`, `Thread_warm`, `Thread_insta`, `Thread_insta2`, serta seri lokasi `Thread_*Rec709.cube`) |
+
 <details>
-<summary>Lihat preview tambahan (Portra 400, Hollywood, Lightroom Aesthetic, Dark Aesthetic)</summary>
+<summary>Lihat daftar lengkap 35 LUT di <code>13_ThreadLUT</code></summary>
 
-| Portra 400 | Hollywood |
-| :---: | :---: |
-| ![Preview Portra 400](LUT_Pack_Rec709/_Previews/03_Portra_400.png) | ![Preview Hollywood](LUT_Pack_Rec709/_Previews/15_Hollywood.png) |
-
-| Lightroom Aesthetic | Dark Aesthetic |
-| :---: | :---: |
-| ![Preview Lightroom Aesthetic](LUT_Pack_Rec709/_Previews/21_Lightroom_Aesthetic.png) | ![Preview Dark Aesthetic](LUT_Pack_Rec709/_Previews/22_Dark_Aesthetic.png) |
+- `Thread_airy.cube`
+- `Thread_AnonRec709.cube`
+- `Thread_BayaganRec709.cube`
+- `Thread_BayamonRec709.cube`
+- `Thread_BukanaRec709.cube`
+- `Thread_CamuyRec709.cube`
+- `Thread_CoamoRec709.cube`
+- `Thread_CocalRec709.cube`
+- `Thread_ColoradoRec709.cube`
+- `Thread_CruzRec709.cube`
+- `Thread_CulebraRec709.cube`
+- `Thread_CuyonRec709.cube`
+- `Thread_daylight neutral.cube`
+- `Thread_DeseadoRec709.cube`
+- `Thread_DulceRec709.cube`
+- `Thread_FajardoRec709.cube`
+- `Thread_GrandeRec709.cube`
+- `Thread_Guayo Rec709.cube`
+- `Thread_GuraboRec709.cube`
+- `Thread_IndioRec709.cube`
+- `Thread_insta.cube`
+- `Thread_insta2.cube`
+- `Thread_JuanRec709.cube`
+- `Thread_LimayRec709.cube`
+- `Thread_LoizaRec709.cube`
+- `Thread_MajadaRec709.cube`
+- `Thread_MaltildeRec709.cube`
+- `Thread_PastilloRec709.cube`
+- `Thread_PlataRec709.cube`
+- `Thread_SabanaRec709.cube`
+- `Thread_SantoRec709.cube`
+- `Thread_TanamaRec709.cube`
+- `Thread_UsabonRec709.cube`
+- `Thread_ViviRec709.cube`
+- `Thread_warm.cube`
 
 </details>
 
@@ -223,10 +262,10 @@ flowchart LR
 
 ### Langkah Pemasangan
 
-1. **Salin LUT ke folder DaVinci Resolve**
-   - Unduh [`LUT_Pack_Rec709.zip`](LUT_Pack_Rec709.zip) lalu ekstrak, atau langsung gunakan folder `LUT_Pack_Rec709/` dari repositori ini.
+1. **Unduh & Ekstrak LUT ke folder DaVinci Resolve**
+   - Unduh [`LUT_Pack_Rec709_All.rar`](LUT_Pack_Rec709_All.rar) lalu ekstrak menggunakan WinRAR / 7-Zip. Hasil ekstrak akan menghasilkan dua folder: `LUT_Pack_Rec709/` dan `LUT_Pack_2_Rec709/`.
    - Di DaVinci Resolve, buka **Project Settings > Color Management > Lookup Tables**, lalu klik **Open LUT Folder**.
-   - Salin folder `01_Kodachrome_64` sampai `23_Fujifilm_Simulations` ke dalam folder tersebut (sebaiknya buat satu subfolder seperti `Rec709_Look_Pack` agar rapi).
+   - Salin folder `LUT_Pack_Rec709` dan `LUT_Pack_2_Rec709` ke dalam folder LUT Resolve tersebut.
    - Kembali ke jendela Project Settings dan klik **Update Lists**, lalu **Save**.
 
 2. **Atur Color Management Project**
@@ -242,7 +281,7 @@ flowchart LR
 
 4. **Terapkan Look LUT Setelah CST Out**
    - Buat serial node baru (`Alt + S` / `Option + S`) tepat di kanan node CST Out (atau setelah node fine balance).
-   - Klik kanan node tersebut > **LUTs** > pilih folder dan file `.cube` yang diinginkan.
+   - Klik kanan node tersebut > **LUTs** > pilih folder `LUT_Pack_Rec709` atau `LUT_Pack_2_Rec709` dan file `.cube` yang diinginkan.
 
 5. **Sesuaikan Intensitas & Finishing**
    - Jika tampilan terlalu kuat, buka panel **Key** di bawah viewer lalu turunkan **Key Output Gain** (misalnya ke `0.60`), atau ganti file ke varian `02_Soft`.
@@ -257,21 +296,14 @@ flowchart LR
 
 ```text
 LUT-agent-skill/
+├── .gitignore                     # Mengabaikan folder hasil ekstrak LUT_Pack_Rec709 & LUT_Pack_2_Rec709
 ├── README.md
-├── LUT_Pack_Rec709.zip            # Paket unduhan tunggal (69.9 MB)
-├── creative-lut-rec709/           # Agent skill & generator Node.js
-│   ├── SKILL.md
-│   ├── PACK_README.md
-│   └── scripts/
-│       ├── lut-engine.mjs
-│       ├── looks.mjs
-│       └── build-pack.mjs
-└── LUT_Pack_Rec709/               # 23 folder look siap pakai (143 file .cube)
-    ├── 01_Kodachrome_64/
-    ├── ...
-    ├── 23_Fujifilm_Simulations/
-    ├── _Previews/                 # 23 contact sheet PNG
-    ├── _Skill/
-    ├── _validation.json
-    └── README.md
+├── LUT_Pack_Rec709_All.rar        # Arsip unduhan gabungan Pack 1 & Pack 2 (83.7 MB, 244 file .cube)
+└── creative-lut-rec709/           # Agent skill & generator Node.js
+    ├── SKILL.md
+    ├── PACK_README.md
+    └── scripts/
+        ├── lut-engine.mjs
+        ├── looks.mjs
+        └── build-pack.mjs
 ```
