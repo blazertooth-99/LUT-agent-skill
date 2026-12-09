@@ -1,0 +1,2004 @@
+[
+ {
+  "file": "01_Kodachrome_64\\Kodachrome64_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.00165,
+   0.007194
+  ],
+  "white": [
+   1,
+   0.999242,
+   0.950608
+  ]
+ },
+ {
+  "file": "01_Kodachrome_64\\Kodachrome64_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.000989,
+   0.0041
+  ],
+  "white": [
+   1,
+   0.999486,
+   0.971178
+  ]
+ },
+ {
+  "file": "01_Kodachrome_64\\Kodachrome64_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.002146,
+   0.009714
+  ],
+  "white": [
+   1,
+   0.99911,
+   0.934467
+  ]
+ },
+ {
+  "file": "01_Kodachrome_64\\Kodachrome64_04_Warm_Sun.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.001648,
+   0.007111
+  ],
+  "white": [
+   1,
+   0.996933,
+   0.91214
+  ]
+ },
+ {
+  "file": "01_Kodachrome_64\\Kodachrome64_05_Faded_Slide.cube",
+  "issues": [],
+  "black": [
+   0.050169,
+   0.051651,
+   0.056587
+  ],
+  "white": [
+   0.969601,
+   0.968919,
+   0.926609
+  ]
+ },
+ {
+  "file": "01_Kodachrome_64\\Kodachrome64_06_Deep_Blue_Sky.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.001648,
+   0.007184
+  ],
+  "white": [
+   1,
+   0.999242,
+   0.950608
+  ]
+ },
+ {
+  "file": "02_Palm_Springs\\PalmSprings_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.028947,
+   0.034806,
+   0.040563
+  ],
+  "white": [
+   1,
+   0.996061,
+   0.932109
+  ]
+ },
+ {
+  "file": "02_Palm_Springs\\PalmSprings_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.017629,
+   0.020834,
+   0.024047
+  ],
+  "white": [
+   1,
+   0.997464,
+   0.962238
+  ]
+ },
+ {
+  "file": "02_Palm_Springs\\PalmSprings_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.037188,
+   0.045346,
+   0.053145
+  ],
+  "white": [
+   1,
+   0.995016,
+   0.90708
+  ]
+ },
+ {
+  "file": "02_Palm_Springs\\PalmSprings_04_Pastel.cube",
+  "issues": [],
+  "black": [
+   0.078678,
+   0.083304,
+   0.087795
+  ],
+  "white": [
+   0.998842,
+   0.995494,
+   0.941135
+  ]
+ },
+ {
+  "file": "02_Palm_Springs\\PalmSprings_05_Golden_Hour.cube",
+  "issues": [],
+  "black": [
+   0.029315,
+   0.034732,
+   0.039864
+  ],
+  "white": [
+   1,
+   0.992834,
+   0.881581
+  ]
+ },
+ {
+  "file": "02_Palm_Springs\\PalmSprings_06_Pool_Teal.cube",
+  "issues": [],
+  "black": [
+   0.002791,
+   0.041635,
+   0.04993
+  ],
+  "white": [
+   1,
+   0.996061,
+   0.932109
+  ]
+ },
+ {
+  "file": "03_Portra_400\\Portra400_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.019162,
+   0.032939,
+   0.032796
+  ],
+  "white": [
+   0.978847,
+   0.968246,
+   0.94569
+  ]
+ },
+ {
+  "file": "03_Portra_400\\Portra400_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.012485,
+   0.019494,
+   0.019441
+  ],
+  "white": [
+   0.988148,
+   0.980878,
+   0.965239
+  ]
+ },
+ {
+  "file": "03_Portra_400\\Portra400_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.022926,
+   0.043361,
+   0.043123
+  ],
+  "white": [
+   0.971185,
+   0.958833,
+   0.932756
+  ]
+ },
+ {
+  "file": "03_Portra_400\\Portra400_04_Overexposed_plus1.cube",
+  "issues": [],
+  "black": [
+   0.058815,
+   0.071943,
+   0.071808
+  ],
+  "white": [
+   0.978847,
+   0.968246,
+   0.94569
+  ]
+ },
+ {
+  "file": "03_Portra_400\\Portra400_05_Cool_Shade.cube",
+  "issues": [],
+  "black": [
+   0.019062,
+   0.032967,
+   0.03302
+  ],
+  "white": [
+   0.97377,
+   0.968307,
+   0.946491
+  ]
+ },
+ {
+  "file": "03_Portra_400\\Portra400_06_Golden.cube",
+  "issues": [],
+  "black": [
+   0.019284,
+   0.032905,
+   0.032515
+  ],
+  "white": [
+   0.993495,
+   0.966566,
+   0.901911
+  ]
+ },
+ {
+  "file": "04_Portra_800\\Portra800_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.020189,
+   0.024521,
+   0.022868
+  ],
+  "white": [
+   1,
+   0.996314,
+   0.946041
+  ]
+ },
+ {
+  "file": "04_Portra_800\\Portra800_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.012066,
+   0.014731,
+   0.013715
+  ],
+  "white": [
+   1,
+   0.997842,
+   0.96797
+  ]
+ },
+ {
+  "file": "04_Portra_800\\Portra800_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.026325,
+   0.031844,
+   0.029733
+  ],
+  "white": [
+   1,
+   0.994914,
+   0.929832
+  ]
+ },
+ {
+  "file": "04_Portra_800\\Portra800_04_Low_Light.cube",
+  "issues": [],
+  "black": [
+   0.020373,
+   0.024454,
+   0.023037
+  ],
+  "white": [
+   0.995435,
+   0.996022,
+   0.950378
+  ]
+ },
+ {
+  "file": "04_Portra_800\\Portra800_05_Pushed_plus1.cube",
+  "issues": [],
+  "black": [
+   0.013654,
+   0.017376,
+   0.015945
+  ],
+  "white": [
+   1,
+   0.998215,
+   0.955517
+  ]
+ },
+ {
+  "file": "04_Portra_800\\Portra800_06_Warm_Wedding.cube",
+  "issues": [],
+  "black": [
+   0.020293,
+   0.024501,
+   0.022711
+  ],
+  "white": [
+   1,
+   0.99567,
+   0.939732
+  ]
+ },
+ {
+  "file": "05_Fashion_Film\\FashionFilm_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.000102,
+   0.001007,
+   0.007447
+  ],
+  "white": [
+   0.999854,
+   0.998562,
+   0.989362
+  ]
+ },
+ {
+  "file": "05_Fashion_Film\\FashionFilm_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.000037,
+   0.000598,
+   0.004597
+  ],
+  "white": [
+   0.999947,
+   0.999145,
+   0.993433
+  ]
+ },
+ {
+  "file": "05_Fashion_Film\\FashionFilm_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.000173,
+   0.001318,
+   0.009471
+  ],
+  "white": [
+   0.999753,
+   0.998118,
+   0.98647
+  ]
+ },
+ {
+  "file": "05_Fashion_Film\\FashionFilm_04_Cool_Editorial.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.001984,
+   0.020748
+  ],
+  "white": [
+   0.993362,
+   0.998566,
+   0.989573
+  ]
+ },
+ {
+  "file": "05_Fashion_Film\\FashionFilm_05_Warm_Glow.cube",
+  "issues": [],
+  "black": [
+   0.000103,
+   0.001005,
+   0.007383
+  ],
+  "white": [
+   0.999856,
+   0.997513,
+   0.98087
+  ]
+ },
+ {
+  "file": "05_Fashion_Film\\FashionFilm_06_Muted.cube",
+  "issues": [],
+  "black": [
+   0.000573,
+   0.001116,
+   0.00498
+  ],
+  "white": [
+   0.999181,
+   0.998406,
+   0.992886
+  ]
+ },
+ {
+  "file": "06_Nomad\\Nomad_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.03027,
+   0.033238,
+   0.034542
+  ],
+  "white": [
+   0.999487,
+   0.997656,
+   0.953687
+  ]
+ },
+ {
+  "file": "06_Nomad\\Nomad_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.018097,
+   0.01996,
+   0.020781
+  ],
+  "white": [
+   0.999815,
+   0.998667,
+   0.971118
+  ]
+ },
+ {
+  "file": "06_Nomad\\Nomad_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.039456,
+   0.043179,
+   0.044812
+  ],
+  "white": [
+   0.999133,
+   0.996833,
+   0.941572
+  ]
+ },
+ {
+  "file": "06_Nomad\\Nomad_04_Desert.cube",
+  "issues": [],
+  "black": [
+   0.030528,
+   0.033191,
+   0.034147
+  ],
+  "white": [
+   0.9995,
+   0.99626,
+   0.942741
+  ]
+ },
+ {
+  "file": "06_Nomad\\Nomad_05_Highland.cube",
+  "issues": [],
+  "black": [
+   0.030113,
+   0.033266,
+   0.034778
+  ],
+  "white": [
+   0.994303,
+   0.997661,
+   0.954374
+  ]
+ },
+ {
+  "file": "06_Nomad\\Nomad_06_Dusty_Matte.cube",
+  "issues": [],
+  "black": [
+   0.079552,
+   0.081896,
+   0.082922
+  ],
+  "white": [
+   0.968811,
+   0.967258,
+   0.931102
+  ]
+ },
+ {
+  "file": "07_Filmmaker\\Filmmaker_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.000075,
+   0.001973,
+   0.005328
+  ],
+  "white": [
+   0.978552,
+   0.968927,
+   0.955452
+  ]
+ },
+ {
+  "file": "07_Filmmaker\\Filmmaker_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.000026,
+   0.001185,
+   0.003234
+  ],
+  "white": [
+   0.987726,
+   0.981281,
+   0.972258
+  ]
+ },
+ {
+  "file": "07_Filmmaker\\Filmmaker_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.000129,
+   0.002562,
+   0.006863
+  ],
+  "white": [
+   0.97119,
+   0.959721,
+   0.943664
+  ]
+ },
+ {
+  "file": "07_Filmmaker\\Filmmaker_04_Teal_Orange.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.005447,
+   0.012309
+  ],
+  "white": [
+   0.99885,
+   0.965891,
+   0.92575
+  ]
+ },
+ {
+  "file": "07_Filmmaker\\Filmmaker_05_Warm_Drama.cube",
+  "issues": [],
+  "black": [
+   0.000037,
+   0.001276,
+   0.003702
+  ],
+  "white": [
+   0.961746,
+   0.951604,
+   0.932835
+  ]
+ },
+ {
+  "file": "07_Filmmaker\\Filmmaker_06_Neutral_Clean.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.000991,
+   0.002775
+  ],
+  "white": [
+   0.990095,
+   0.98436,
+   0.976332
+  ]
+ },
+ {
+  "file": "08_Portrait_160\\Portrait160_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.020048,
+   0.01999,
+   0.019956
+  ],
+  "white": [
+   0.969938,
+   0.969482,
+   0.968329
+  ]
+ },
+ {
+  "file": "08_Portrait_160\\Portrait160_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.012018,
+   0.011996,
+   0.011984
+  ],
+  "white": [
+   0.981982,
+   0.981682,
+   0.980837
+  ]
+ },
+ {
+  "file": "08_Portrait_160\\Portrait160_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.026079,
+   0.025984,
+   0.025928
+  ],
+  "white": [
+   0.96088,
+   0.960342,
+   0.959072
+  ]
+ },
+ {
+  "file": "08_Portrait_160\\Portrait160_04_Bright_Airy.cube",
+  "issues": [],
+  "black": [
+   0.049764,
+   0.049708,
+   0.049675
+  ],
+  "white": [
+   0.969938,
+   0.969482,
+   0.968329
+  ]
+ },
+ {
+  "file": "08_Portrait_160\\Portrait160_05_Studio_Neutral.cube",
+  "issues": [],
+  "black": [
+   0.019996,
+   0.020001,
+   0.020004
+  ],
+  "white": [
+   0.967387,
+   0.96952,
+   0.968499
+  ]
+ },
+ {
+  "file": "08_Portrait_160\\Portrait160_06_Warm_Skin.cube",
+  "issues": [],
+  "black": [
+   0.020134,
+   0.019976,
+   0.019842
+  ],
+  "white": [
+   0.970229,
+   0.968803,
+   0.962795
+  ]
+ },
+ {
+  "file": "09_Road_Runner\\RoadRunner_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.001594,
+   0.010802
+  ],
+  "white": [
+   1,
+   0.997416,
+   0.972126
+  ]
+ },
+ {
+  "file": "09_Road_Runner\\RoadRunner_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.000969,
+   0.006022
+  ],
+  "white": [
+   1,
+   0.998394,
+   0.984531
+  ]
+ },
+ {
+  "file": "09_Road_Runner\\RoadRunner_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.002049,
+   0.014801
+  ],
+  "white": [
+   1,
+   0.996734,
+   0.961651
+  ]
+ },
+ {
+  "file": "09_Road_Runner\\RoadRunner_04_Asphalt.cube",
+  "issues": [],
+  "black": [
+   0.000482,
+   0.001678,
+   0.008638
+  ],
+  "white": [
+   0.994878,
+   0.996834,
+   0.978185
+  ]
+ },
+ {
+  "file": "09_Road_Runner\\RoadRunner_05_Sunset_Drive.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.001591,
+   0.010647
+  ],
+  "white": [
+   1,
+   0.990974,
+   0.932656
+  ]
+ },
+ {
+  "file": "09_Road_Runner\\RoadRunner_06_Night_Neon.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.005066,
+   0.020411
+  ],
+  "white": [
+   1,
+   0.984379,
+   0.992422
+  ]
+ },
+ {
+  "file": "10_Moody_Aqua\\MoodyAqua_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.005959,
+   0.04878,
+   0.04952
+  ],
+  "white": [
+   0.963126,
+   0.956073,
+   0.941606
+  ]
+ },
+ {
+  "file": "10_Moody_Aqua\\MoodyAqua_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.007283,
+   0.02823,
+   0.02975
+  ],
+  "white": [
+   0.97585,
+   0.971337,
+   0.961955
+  ]
+ },
+ {
+  "file": "10_Moody_Aqua\\MoodyAqua_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.010326,
+   0.064603,
+   0.063109
+  ],
+  "white": [
+   0.954409,
+   0.945713,
+   0.928061
+  ]
+ },
+ {
+  "file": "10_Moody_Aqua\\MoodyAqua_04_Deep_Ocean.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.046021,
+   0.051981
+  ],
+  "white": [
+   0.938773,
+   0.932193,
+   0.91899
+  ]
+ },
+ {
+  "file": "10_Moody_Aqua\\MoodyAqua_05_Mint_Fade.cube",
+  "issues": [],
+  "black": [
+   0.059088,
+   0.095287,
+   0.095884
+  ],
+  "white": [
+   0.933431,
+   0.927417,
+   0.915231
+  ]
+ },
+ {
+  "file": "10_Moody_Aqua\\MoodyAqua_06_Warm_Skin_Aqua.cube",
+  "issues": [],
+  "black": [
+   0.005985,
+   0.048746,
+   0.049237
+  ],
+  "white": [
+   0.963558,
+   0.955478,
+   0.936289
+  ]
+ },
+ {
+  "file": "11_Lomography\\Lomography_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0.098556
+  ],
+  "white": [
+   1,
+   1,
+   0.852166
+  ]
+ },
+ {
+  "file": "11_Lomography\\Lomography_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0.05468
+  ],
+  "white": [
+   1,
+   1,
+   0.91798
+  ]
+ },
+ {
+  "file": "11_Lomography\\Lomography_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0.13536
+  ],
+  "white": [
+   1,
+   1,
+   0.796961
+  ]
+ },
+ {
+  "file": "11_Lomography\\Lomography_04_Redscale.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.004917,
+   0.058115
+  ],
+  "white": [
+   1,
+   0.990525,
+   0.699046
+  ]
+ },
+ {
+  "file": "11_Lomography\\Lomography_05_Purple_Chrome.cube",
+  "issues": [],
+  "black": [
+   0.019161,
+   0,
+   0.093382
+  ],
+  "white": [
+   0.930444,
+   1,
+   0.870946
+  ]
+ },
+ {
+  "file": "11_Lomography\\Lomography_06_X_Pro_Green.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.00382,
+   0.102376
+  ],
+  "white": [
+   1,
+   1,
+   0.852166
+  ]
+ },
+ {
+  "file": "12_Kodak_Portra_Standard\\KodakPortra_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.019178,
+   0.039611,
+   0.035908
+  ],
+  "white": [
+   0.972689,
+   0.959034,
+   0.915645
+  ]
+ },
+ {
+  "file": "12_Kodak_Portra_Standard\\KodakPortra_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.013332,
+   0.023231,
+   0.021473
+  ],
+  "white": [
+   0.983589,
+   0.975411,
+   0.948992
+  ]
+ },
+ {
+  "file": "12_Kodak_Portra_Standard\\KodakPortra_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.021405,
+   0.052526,
+   0.04684
+  ],
+  "white": [
+   0.96452,
+   0.94676,
+   0.89098
+  ]
+ },
+ {
+  "file": "12_Kodak_Portra_Standard\\KodakPortra_04_Faded.cube",
+  "issues": [],
+  "black": [
+   0.070223,
+   0.087404,
+   0.084346
+  ],
+  "white": [
+   0.941892,
+   0.930158,
+   0.894034
+  ]
+ },
+ {
+  "file": "12_Kodak_Portra_Standard\\KodakPortra_05_Sunny.cube",
+  "issues": [],
+  "black": [
+   0.019301,
+   0.039569,
+   0.035599
+  ],
+  "white": [
+   0.973085,
+   0.958026,
+   0.907786
+  ]
+ },
+ {
+  "file": "12_Kodak_Portra_Standard\\KodakPortra_06_Cool.cube",
+  "issues": [],
+  "black": [
+   0.009316,
+   0.041915,
+   0.042476
+  ],
+  "white": [
+   0.966373,
+   0.95913,
+   0.917116
+  ]
+ },
+ {
+  "file": "13_Elite_Chrome\\EliteChrome_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   0.998357,
+   1,
+   1
+  ]
+ },
+ {
+  "file": "13_Elite_Chrome\\EliteChrome_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   0.999065,
+   1,
+   1
+  ]
+ },
+ {
+  "file": "13_Elite_Chrome\\EliteChrome_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   0.997782,
+   1,
+   1
+  ]
+ },
+ {
+  "file": "13_Elite_Chrome\\EliteChrome_04_Warm_Chrome.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   0.99839,
+   0.998599,
+   0.988543
+  ]
+ },
+ {
+  "file": "13_Elite_Chrome\\EliteChrome_05_Vivid_Nature.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   0.998357,
+   1,
+   1
+  ]
+ },
+ {
+  "file": "13_Elite_Chrome\\EliteChrome_06_Cross_Chrome.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0.04
+  ],
+  "white": [
+   0.998357,
+   1,
+   0.94
+  ]
+ },
+ {
+  "file": "14_Brooklyn\\Brooklyn_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.030506,
+   0.032338,
+   0.040392
+  ],
+  "white": [
+   0.999604,
+   0.999058,
+   0.983059
+  ]
+ },
+ {
+  "file": "14_Brooklyn\\Brooklyn_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.018183,
+   0.019397,
+   0.024762
+  ],
+  "white": [
+   0.999857,
+   0.999497,
+   0.988937
+  ]
+ },
+ {
+  "file": "14_Brooklyn\\Brooklyn_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.03985,
+   0.042042,
+   0.051623
+  ],
+  "white": [
+   0.99933,
+   0.998669,
+   0.979485
+  ]
+ },
+ {
+  "file": "14_Brooklyn\\Brooklyn_04_Concrete.cube",
+  "issues": [],
+  "black": [
+   0.031012,
+   0.032386,
+   0.038427
+  ],
+  "white": [
+   0.999208,
+   0.998798,
+   0.986799
+  ]
+ },
+ {
+  "file": "14_Brooklyn\\Brooklyn_05_Night_Street.cube",
+  "issues": [],
+  "black": [
+   0.013413,
+   0.036562,
+   0.04888
+  ],
+  "white": [
+   0.955294,
+   0.951316,
+   0.935833
+  ]
+ },
+ {
+  "file": "14_Brooklyn\\Brooklyn_06_Warm_Brick.cube",
+  "issues": [],
+  "black": [
+   0.030766,
+   0.032293,
+   0.03993
+  ],
+  "white": [
+   0.999612,
+   0.997659,
+   0.971794
+  ]
+ },
+ {
+  "file": "15_Hollywood\\Hollywood_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.005815,
+   0.011525
+  ],
+  "white": [
+   0.994427,
+   0.96639,
+   0.933835
+  ]
+ },
+ {
+  "file": "15_Hollywood\\Hollywood_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.003473,
+   0.006956
+  ],
+  "white": [
+   0.996619,
+   0.979817,
+   0.960581
+  ]
+ },
+ {
+  "file": "15_Hollywood\\Hollywood_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.007611,
+   0.014853
+  ],
+  "white": [
+   0.992885,
+   0.956374,
+   0.912941
+  ]
+ },
+ {
+  "file": "15_Hollywood\\Hollywood_04_Action_Blockbuster.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.005957,
+   0.013172
+  ],
+  "white": [
+   1,
+   0.972607,
+   0.927491
+  ]
+ },
+ {
+  "file": "15_Hollywood\\Hollywood_05_Drama_Desat.cube",
+  "issues": [],
+  "black": [
+   0.001497,
+   0.005568,
+   0.009565
+  ],
+  "white": [
+   0.987174,
+   0.967462,
+   0.944573
+  ]
+ },
+ {
+  "file": "15_Hollywood\\Hollywood_06_Golden_Epic.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.005805,
+   0.011359
+  ],
+  "white": [
+   1,
+   0.963562,
+   0.885974
+  ]
+ },
+ {
+  "file": "16_Creatives\\Creatives_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.063259,
+   0.047823,
+   0.091383
+  ],
+  "white": [
+   0.9968,
+   0.969014,
+   0.947014
+  ]
+ },
+ {
+  "file": "16_Creatives\\Creatives_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.037344,
+   0.030457,
+   0.05057
+  ],
+  "white": [
+   0.998809,
+   0.980596,
+   0.966676
+  ]
+ },
+ {
+  "file": "16_Creatives\\Creatives_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.083242,
+   0.060014,
+   0.124414
+  ],
+  "white": [
+   0.9947,
+   0.960802,
+   0.933372
+  ]
+ },
+ {
+  "file": "16_Creatives\\Creatives_04_Pastel_Dream.cube",
+  "issues": [],
+  "black": [
+   0.098576,
+   0.086655,
+   0.119668
+  ],
+  "white": [
+   0.99328,
+   0.969661,
+   0.950961
+  ]
+ },
+ {
+  "file": "16_Creatives\\Creatives_05_Indie_Teal.cube",
+  "issues": [],
+  "black": [
+   0.007133,
+   0.038296,
+   0.061869
+  ],
+  "white": [
+   1,
+   0.979192,
+   0.955272
+  ]
+ },
+ {
+  "file": "16_Creatives\\Creatives_06_Magenta_Mood.cube",
+  "issues": [],
+  "black": [
+   0.090126,
+   0.038366,
+   0.106475
+  ],
+  "white": [
+   0.996845,
+   0.966676,
+   0.947706
+  ]
+ },
+ {
+  "file": "17_Vintage_Fox\\VintageFox_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.0506,
+   0.076346,
+   0.06423
+  ],
+  "white": [
+   0.945987,
+   0.928407,
+   0.87383
+  ]
+ },
+ {
+  "file": "17_Vintage_Fox\\VintageFox_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.032628,
+   0.044982,
+   0.040049
+  ],
+  "white": [
+   0.968027,
+   0.957015,
+   0.921784
+  ]
+ },
+ {
+  "file": "17_Vintage_Fox\\VintageFox_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.065132,
+   0.09959,
+   0.082007
+  ],
+  "white": [
+   0.928987,
+   0.906987,
+   0.840044
+  ]
+ },
+ {
+  "file": "17_Vintage_Fox\\VintageFox_04_70s_Sepia.cube",
+  "issues": [],
+  "black": [
+   0.057787,
+   0.074,
+   0.065509
+  ],
+  "white": [
+   0.939962,
+   0.926311,
+   0.882318
+  ]
+ },
+ {
+  "file": "17_Vintage_Fox\\VintageFox_05_Faded_Polaroid.cube",
+  "issues": [],
+  "black": [
+   0.065554,
+   0.110499,
+   0.150265
+  ],
+  "white": [
+   0.947067,
+   0.928407,
+   0.837709
+  ]
+ },
+ {
+  "file": "17_Vintage_Fox\\VintageFox_06_Rusty_Orange.cube",
+  "issues": [],
+  "black": [
+   0.042484,
+   0.066245,
+   0.054967
+  ],
+  "white": [
+   0.95635,
+   0.9388,
+   0.887987
+  ]
+ },
+ {
+  "file": "18_Fast_Film\\FastFilm_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.021671,
+   0.046067,
+   0.033869
+  ],
+  "white": [
+   0.999784,
+   0.999784,
+   0.97282
+  ]
+ },
+ {
+  "file": "18_Fast_Film\\FastFilm_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.014738,
+   0.027066,
+   0.020902
+  ],
+  "white": [
+   0.999922,
+   0.999922,
+   0.983025
+  ]
+ },
+ {
+  "file": "18_Fast_Film\\FastFilm_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.025896,
+   0.060641,
+   0.043268
+  ],
+  "white": [
+   0.999634,
+   0.999634,
+   0.96575
+  ]
+ },
+ {
+  "file": "18_Fast_Film\\FastFilm_04_Pushed.cube",
+  "issues": [],
+  "black": [
+   0.013559,
+   0.035543,
+   0.024308
+  ],
+  "white": [
+   1,
+   1,
+   0.979304
+  ]
+ },
+ {
+  "file": "18_Fast_Film\\FastFilm_05_Low_Light_Cool.cube",
+  "issues": [],
+  "black": [
+   0.007434,
+   0.049391,
+   0.043223
+  ],
+  "white": [
+   0.993292,
+   0.999784,
+   0.973343
+  ]
+ },
+ {
+  "file": "18_Fast_Film\\FastFilm_06_Doc_Neutral.cube",
+  "issues": [],
+  "black": [
+   0.0124,
+   0.022516,
+   0.017458
+  ],
+  "white": [
+   0.999977,
+   0.999977,
+   0.985319
+  ]
+ },
+ {
+  "file": "19_Dusk\\Dusk_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.030993,
+   0.030101,
+   0.054101
+  ],
+  "white": [
+   0.989164,
+   0.961523,
+   0.946516
+  ]
+ },
+ {
+  "file": "19_Dusk\\Dusk_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.018165,
+   0.018034,
+   0.033018
+  ],
+  "white": [
+   0.992015,
+   0.975218,
+   0.965811
+  ]
+ },
+ {
+  "file": "19_Dusk\\Dusk_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.041479,
+   0.039185,
+   0.069223
+  ],
+  "white": [
+   0.98793,
+   0.952042,
+   0.93332
+  ]
+ },
+ {
+  "file": "19_Dusk\\Dusk_04_Blue_Hour.cube",
+  "issues": [],
+  "black": [
+   0.024387,
+   0.030122,
+   0.073497
+  ],
+  "white": [
+   0.98157,
+   0.961655,
+   0.947363
+  ]
+ },
+ {
+  "file": "19_Dusk\\Dusk_05_Pink_Dusk.cube",
+  "issues": [],
+  "black": [
+   0.031133,
+   0.030062,
+   0.054075
+  ],
+  "white": [
+   1,
+   0.946084,
+   0.951869
+  ]
+ },
+ {
+  "file": "19_Dusk\\Dusk_06_Night_Fall.cube",
+  "issues": [],
+  "black": [
+   0.025161,
+   0.024501,
+   0.04271
+  ],
+  "white": [
+   0.925858,
+   0.903561,
+   0.89244
+  ]
+ },
+ {
+  "file": "20_Portrait\\Portrait_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.015049,
+   0.014992,
+   0.014935
+  ],
+  "white": [
+   0.974989,
+   0.974423,
+   0.971447
+  ]
+ },
+ {
+  "file": "20_Portrait\\Portrait_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.009018,
+   0.008997,
+   0.008976
+  ],
+  "white": [
+   0.985001,
+   0.984656,
+   0.982634
+  ]
+ },
+ {
+  "file": "20_Portrait\\Portrait_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.019581,
+   0.019487,
+   0.019392
+  ],
+  "white": [
+   0.967467,
+   0.96675,
+   0.963243
+  ]
+ },
+ {
+  "file": "20_Portrait\\Portrait_04_Bright_Clean.cube",
+  "issues": [],
+  "black": [
+   0.034941,
+   0.034885,
+   0.034829
+  ],
+  "white": [
+   0.974989,
+   0.974423,
+   0.971447
+  ]
+ },
+ {
+  "file": "20_Portrait\\Portrait_05_Warm_Golden.cube",
+  "issues": [],
+  "black": [
+   0.015145,
+   0.014976,
+   0.014807
+  ],
+  "white": [
+   0.987777,
+   0.97249,
+   0.935533
+  ]
+ },
+ {
+  "file": "20_Portrait\\Portrait_06_Moody_Portrait.cube",
+  "issues": [],
+  "black": [
+   0.001382,
+   0.010857,
+   0.015992
+  ],
+  "white": [
+   0.939206,
+   0.938586,
+   0.936488
+  ]
+ },
+ {
+  "file": "21_Lightroom_Aesthetic\\LightroomAesthetic_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.052228,
+   0.066276,
+   0.073081
+  ],
+  "white": [
+   0.998137,
+   0.979865,
+   0.946951
+  ]
+ },
+ {
+  "file": "21_Lightroom_Aesthetic\\LightroomAesthetic_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.033957,
+   0.040228,
+   0.04328
+  ],
+  "white": [
+   0.999304,
+   0.98735,
+   0.966704
+  ]
+ },
+ {
+  "file": "21_Lightroom_Aesthetic\\LightroomAesthetic_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.065224,
+   0.085649,
+   0.095506
+  ],
+  "white": [
+   0.996926,
+   0.974585,
+   0.93325
+  ]
+ },
+ {
+  "file": "21_Lightroom_Aesthetic\\LightroomAesthetic_04_Cream_Beige.cube",
+  "issues": [],
+  "black": [
+   0.054714,
+   0.065736,
+   0.070883
+  ],
+  "white": [
+   1,
+   0.979482,
+   0.91937
+  ]
+ },
+ {
+  "file": "21_Lightroom_Aesthetic\\LightroomAesthetic_05_Clean_White.cube",
+  "issues": [],
+  "black": [
+   0.024149,
+   0.039069,
+   0.046897
+  ],
+  "white": [
+   0.988146,
+   0.979915,
+   0.94993
+  ]
+ },
+ {
+  "file": "21_Lightroom_Aesthetic\\LightroomAesthetic_06_Peach_Pastel.cube",
+  "issues": [],
+  "black": [
+   0.052228,
+   0.066276,
+   0.073081
+  ],
+  "white": [
+   1,
+   0.973712,
+   0.924587
+  ]
+ },
+ {
+  "file": "22_Dark_Aesthetic\\DarkAesthetic_01_Standard.cube",
+  "issues": [],
+  "black": [
+   0.031993,
+   0.054862,
+   0.054862
+  ],
+  "white": [
+   0.875051,
+   0.862699,
+   0.845406
+  ]
+ },
+ {
+  "file": "22_Dark_Aesthetic\\DarkAesthetic_02_Soft.cube",
+  "issues": [],
+  "black": [
+   0.019,
+   0.03297,
+   0.03297
+  ],
+  "white": [
+   0.920484,
+   0.911984,
+   0.900084
+  ]
+ },
+ {
+  "file": "22_Dark_Aesthetic\\DarkAesthetic_03_Strong.cube",
+  "issues": [],
+  "black": [
+   0.044384,
+   0.070566,
+   0.070566
+  ],
+  "white": [
+   0.843626,
+   0.829611,
+   0.809989
+  ]
+ },
+ {
+  "file": "22_Dark_Aesthetic\\DarkAesthetic_04_Dark_Teal.cube",
+  "issues": [],
+  "black": [
+   0,
+   0.063831,
+   0.068108
+  ],
+  "white": [
+   0.871272,
+   0.86288,
+   0.846991
+  ]
+ },
+ {
+  "file": "22_Dark_Aesthetic\\DarkAesthetic_05_Dark_Brown.cube",
+  "issues": [],
+  "black": [
+   0.052816,
+   0.051396,
+   0.02669
+  ],
+  "white": [
+   0.898805,
+   0.858381,
+   0.786558
+  ]
+ },
+ {
+  "file": "22_Dark_Aesthetic\\DarkAesthetic_06_Noir.cube",
+  "issues": [],
+  "black": [
+   0.047839,
+   0.050583,
+   0.050583
+  ],
+  "white": [
+   0.865394,
+   0.863911,
+   0.861836
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_01_Provia_Standard.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_02_Velvia_Vivid.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   1,
+   0.99969,
+   1
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_03_Astia_Soft.cube",
+  "issues": [],
+  "black": [
+   0.01,
+   0.01,
+   0.01
+  ],
+  "white": [
+   0.98,
+   0.98,
+   0.98
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_04_Classic_Chrome.cube",
+  "issues": [],
+  "black": [
+   0.000298,
+   0.001686,
+   0.003082
+  ],
+  "white": [
+   0.979998,
+   0.979952,
+   0.978253
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_05_Classic_Negative.cube",
+  "issues": [],
+  "black": [
+   0.000478,
+   0.000956,
+   0.033277
+  ],
+  "white": [
+   0.999449,
+   0.999286,
+   0.957829
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_06_Eterna_Cinema.cube",
+  "issues": [],
+  "black": [
+   0.020006,
+   0.032593,
+   0.033738
+  ],
+  "white": [
+   0.95,
+   0.95,
+   0.95
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_07_Eterna_Bleach_Bypass.cube",
+  "issues": [],
+  "black": [
+   0.012375,
+   0.021771,
+   0.024903
+  ],
+  "white": [
+   0.96,
+   0.96,
+   0.96
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_08_Pro_Neg_Hi.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_09_Nostalgic_Neg.cube",
+  "issues": [],
+  "black": [
+   0.020162,
+   0.019973,
+   0.019782
+  ],
+  "white": [
+   0.981817,
+   0.956957,
+   0.903799
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_10_Reala_Ace.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "file": "23_Fujifilm_Simulations\\Fujifilm_11_Acros_Mono.cube",
+  "issues": [],
+  "black": [
+   0,
+   0,
+   0
+  ],
+  "white": [
+   1,
+   1,
+   1
+  ]
+ }
+]
