@@ -95,63 +95,72 @@ File naming: `<short>_<NN>_<Variant_Name>.cube`, NN follows variant order in `lo
 
 `scripts/build-lightroom-mobile.mjs` converts all `.cube` LUTs across `LUT_Pack_Rec709`
 (143 LUTs) and `LUT_Pack_2_Rec709` (101 LUTs) into **244 Adobe Lightroom / Lightroom Mobile
-presets (`.xmp`)** inside a unified output folder (`LUT_Pack_LightRoomMobile`).
+presets (`.xmp`)** inside a unified output folder (`Lance_LUT_Pack_LightRoomMobile`).
 
 ### Usage (run from repo root)
 
 ```bash
-# Default: reads LUT_Pack_Rec709 & LUT_Pack_2_Rec709 -> writes LUT_Pack_LightRoomMobile
+# Default: reads Pack 1 & Pack 2 -> writes Lance_LUT_Pack_LightRoomMobile
 node creative-lut-rec709/scripts/build-lightroom-mobile.mjs
 
 # Custom input/output paths
 node creative-lut-rec709/scripts/build-lightroom-mobile.mjs \
-  --out LUT_Pack_LightRoomMobile \
+  --out Lance_LUT_Pack_LightRoomMobile \
   --pack1 LUT_Pack_Rec709 \
   --pack2 LUT_Pack_2_Rec709
 ```
 
 ### How `.cube` -> `.xmp` conversion works
 
-Lightroom Mobile does not import `.cube` files directly. Instead, each `.cube` 3D LUT is
-embedded inside a Camera Raw `.xmp` preset (`crs:PresetType="Normal"`, ACR `14.3`, Process
-Version `11.0`) as a `<crs:Look>` entry containing an Adobe DNG SDK `dng_rgb_table`:
+Lightroom Mobile does not import `.cube` files directly, and hides `PresetType="Normal"` XMP
+files whose outer `<rdf:Description>` has no develop sliders and relies solely on an
+unregistered inline `crs:RGBTable` creative profile. Instead, `build-lightroom-mobile.mjs`
+analyses each 3D `.cube` LUT via tetrahedral sampling and decomposes its colour and tonal
+response into native **Adobe Camera Raw / Lightroom Mobile PV2012 develop settings**
+(`crs:Version="11.3"`, `crs:ProcessVersion="11.0"`, `crs:HasSettings="True"`, `<crs:Look crs:Name=""/>`),
+so every preset appears reliably under **Presets > Yours > User Presets** and works on both
+**JPG/HEIC** and **RAW/DNG** images:
 
-- **Grid resampling (`<= 32^3`):** Adobe's DNG SDK enforces `kMaxDivisions3D = 32` (tables
-  above `32^3` are rejected by Lightroom). `33^3`, `64^3`, and `65^3` `.cube` files are
-  resampled onto a `32^3` grid using **tetrahedral interpolation** (`32^3` `.cube` files
-  with `0..1` domain copy grid nodes directly).
-- **Binary layout (`dng_big_table` / `dng_rgb_table`):**
-  1. Header: `uint32` LE `[type=1, version=1, dimensions=3, divisions=N]`.
-  2. Body: `N^3` RGB triplets (`uint16` LE) stored as 16-bit unsigned deltas from identity
-     (`(toU16(rgb) - nop[idx]) & 0xffff`), ordered **R outermost, G middle, B innermost**
-     (opposite of `.cube`'s R-fastest order).
-  3. Trailer: `uint32` LE `[primaries=0 (sRGB), gamma=1 (sRGB), gamut=0 (clip)]` followed
-     by `float64` LE `[minAmount=0.0, maxAmount=2.0]`, enabling Lightroom's preset
-     **Amount** slider from `0%` to `200%`.
-- **Compression & encoding:** The uncompressed binary block is hashed with MD5 (uppercase
-  hex fingerprint), compressed with `zlib.deflateSync` (level 9), prefixed with its
-  `uint32` LE uncompressed byte length, and encoded with Adobe's 85-character ASCII table
-  into `crs:RGBTable="<MD5>"` and `crs:Table_<MD5>="<encoded>"`.
-- **Round-trip validation:** Every generated table is decoded back with `decodeTableString`
-  (verifying zlib size, MD5 fingerprint, headers, and every grid node against the source
-  `.cube` within `0.75 / 65535` 16-bit quantisation tolerance) before writing the `.xmp`.
+- **Orthogonal tonal & neutral-axis decomposition (zero double-counting):**
+  1. Samples 65 neutral grey points `L(t, t, t)` and extracts proportional **Basic 2012**
+     controls (`Exposure2012`, `Contrast2012`, `Highlights2012`, `Shadows2012`,
+     `Whites2012`, `Blacks2012`), then maps the exact residual luma curve into a 7-point
+     `<crs:ToneCurvePV2012>` (`0..255`), preserving lifted matte blacks and creamy rolled
+     highlights to 1 code value.
+  2. Extracts mid-grey warmth and green/magenta shift into `crs:IncrementalTemperature` and
+     `crs:IncrementalTint` (`crs:WhiteBalance="Custom"`), subtle shadow/highlight tinting
+     into `SplitToningShadowHue/Saturation` and `SplitToningHighlightHue/Saturation`, and
+     fits the exact remaining per-channel shadow/highlight crossover into 7-point
+     `<crs:ToneCurvePV2012Red>`, `<crs:ToneCurvePV2012Green>`, and `<crs:ToneCurvePV2012Blue>`.
+- **Selective 3D colour decomposition (8-band HSL + Camera Calibration):**
+  1. Evaluates the 1D neutral-curve baseline on chromatic test swatches across Lightroom's
+     8 HSL hue bands (`Red 0`, `Orange 30` with extra skin-tone weights, `Yellow 60`,
+     `Green 120`, `Aqua 180`, `Blue 225`, `Purple 270`, `Magenta 315`) and compares it
+     against the full 3D `.cube` output `L(r, g, b)`.
+  2. Fits global `Saturation` and low-chroma `Vibrance`, shares ~25% of primary R/G/B corner
+     shifts with **Camera Calibration** (`ShadowTint`, `RedHue/Saturation`,
+     `GreenHue/Saturation`, `BlueHue/Saturation`), and writes the band-specific residuals to
+     `HueAdjustment*`, `SaturationAdjustment*`, and `LuminanceAdjustment*`.
+  3. Automatically detects monochrome / B&W LUTs (e.g. `Fujifilm_11_Acros_Mono.cube`,
+     `Cine_Film_Noir_BW_709.cube`), setting `crs:Saturation="-100"` while keeping per-band
+     `LuminanceAdjustment*` channel filtering intact.
 
 ### Lightroom Mobile output layout
 
 ```
-LUT_Pack_LightRoomMobile/
-  00_IMPORT_SEKALIGUS_ZIP/          optional bulk-import ZIPs generated by the script
+Lance_LUT_Pack_LightRoomMobile/
+  00_IMPORT_SEKALIGUS_ZIP/
     LUT_Pack_1_Rec709_ALL.zip       all 143 Pack 1 .xmp presets for one-step mobile import
     LUT_Pack_2_Rec709_ALL.zip       all 101 Pack 2 .xmp presets for one-step mobile import
   LUT_Pack_1_Rec709/
-    01_Kodachrome_64/*.xmp          grouped in Lightroom as "P1 - 01 Kodachrome 64"
+    01_Kodachrome_64/*.xmp          appears in User Presets by filename stem
     ...
     23_Fujifilm_Simulations/*.xmp
   LUT_Pack_2_Rec709/
-    01_Dark_Aesthetic/*.xmp         grouped in Lightroom as "P2 - 01 Dark Aesthetic"
+    01_Dark_Aesthetic/*.xmp
     ...
     13_ThreadLUT/*.xmp
-  _daftar_preset.json               conversion manifest (244 presets, source mapping, 0 failures)
+  _daftar_preset.json               conversion manifest (244 presets, parameter summary, 0 failures)
 ```
 
 ## Tone model

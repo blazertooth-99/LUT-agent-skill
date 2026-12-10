@@ -2,7 +2,7 @@
 
 > **Made by [Lancea](https://github.com/blazertooth-99)** · Co-built & documented with **Gemini AI Agent**
 
-Repository ini berisi agent skill `creative-lut-rec709` untuk membuat, memodifikasi, dan mengonversi 3D LUT `.cube` ke preset Adobe Lightroom Mobile (`.xmp`), serta tiga paket siap pakai berisi **244 LUT / Preset** (**36 folder kategori**): dua pack `.cube` (`LUT_Pack_Rec709` dan `LUT_Pack_2_Rec709`) untuk DaVinci Resolve (setelah node CST Out ke Rec.709 / sRGB) dan satu pack gabungan `.xmp` (`LUT_Pack_LightRoomMobile`) untuk Adobe Lightroom Mobile (Android & iOS) maupun Lightroom Desktop / Camera Raw.
+Repository ini berisi agent skill `creative-lut-rec709` untuk membuat, memodifikasi, dan mengonversi 3D LUT `.cube` ke preset Adobe Lightroom Mobile (`.xmp`), serta tiga paket siap pakai berisi **244 LUT / Preset** (**36 folder kategori**): dua pack `.cube` (`LUT_Pack_Rec709` dan `LUT_Pack_2_Rec709`) untuk DaVinci Resolve (setelah node CST Out ke Rec.709 / sRGB) dan satu pack gabungan `.xmp` (`Lance_LUT_Pack_LightRoomMobile`) untuk Adobe Lightroom Mobile (Android & iOS) maupun Lightroom Desktop / Camera Raw.
 
 ![LUT Count](https://img.shields.io/badge/LUTs%20%26%20Presets-244%20looks-111827?style=flat-square)
 ![Looks](https://img.shields.io/badge/Folders-36%20categories-1f2937?style=flat-square)
@@ -13,7 +13,7 @@ Repository ini berisi agent skill `creative-lut-rec709` untuk membuat, memodifik
 ![Made by](https://img.shields.io/badge/Made%20by-Lancea-4f46e5?style=flat-square)
 ![AI Agent](https://img.shields.io/badge/AI%20Agent-Gemini-2563eb?style=flat-square)
 
-[Visual Showcase (Top 5 Picks)](#visual-showcase--top-5-editors-picks) · [Tentang Skill](#tentang-skill) · [Kegunaan Skill](#kegunaan-skill) · [Instalasi Skill](#instalasi-skill) · [Tentang LUT Pack](#tentang-lut-pack) · [Pack 1: LUT_Pack_Rec709](#pack-1-lut_pack_rec709) · [Pack 2: LUT_Pack_2_Rec709](#pack-2-lut_pack_2_rec709) · [Pack 3: LUT_Pack_LightRoomMobile](#pack-3-lut_pack_lightroommobile) · [Cara Pasang di DaVinci Resolve](#cara-pasang-di-davinci-resolve-after-cst-out) · [Cara Pasang & Aplikasi di Lightroom Mobile](#cara-pasang--aplikasi-di-lightroom-mobile) · [Credits](#credits)
+[Visual Showcase (Top 5 Picks)](#visual-showcase--top-5-editors-picks) · [Tentang Skill](#tentang-skill) · [Kegunaan Skill](#kegunaan-skill) · [Instalasi Skill](#instalasi-skill) · [Tentang LUT Pack](#tentang-lut-pack) · [Pack 1: LUT_Pack_Rec709](#pack-1-lut_pack_rec709) · [Pack 2: LUT_Pack_2_Rec709](#pack-2-lut_pack_2_rec709) · [Pack 3: Lance_LUT_Pack_LightRoomMobile](#pack-3-lance_lut_pack_lightroommobile) · [Cara Pasang di DaVinci Resolve](#cara-pasang-di-davinci-resolve-after-cst-out) · [Cara Pasang & Aplikasi di Lightroom Mobile](#cara-pasang--aplikasi-di-lightroom-mobile) · [Credits](#credits)
 
 ---
 
@@ -86,7 +86,7 @@ Mesin pengolah warnanya berjalan di Node.js tanpa dependensi wajib:
 | [`scripts/lut-engine.mjs`](creative-lut-rec709/scripts/lut-engine.mjs) | Implementasi 12 operasi warna, penulis `.cube`, dan parser trilinear untuk preview |
 | [`scripts/looks.mjs`](creative-lut-rec709/scripts/looks.mjs) | Konfigurasi 23 resep look beserta variasi masing-masing |
 | [`scripts/build-pack.mjs`](creative-lut-rec709/scripts/build-pack.mjs) | Generator folder, file `.cube`, `README.md` per folder, validasi, dan contact sheet PNG |
-| [`scripts/build-lightroom-mobile.mjs`](creative-lut-rec709/scripts/build-lightroom-mobile.mjs) | Konverter seluruh file `.cube` (Pack 1 & Pack 2) menjadi preset `.xmp` Lightroom Mobile (`crs:Look` / `RGBTable` 32³) beserta arsip `.zip` siap impor |
+| [`scripts/build-lightroom-mobile.mjs`](creative-lut-rec709/scripts/build-lightroom-mobile.mjs) | Konverter seluruh file `.cube` (Pack 1 & Pack 2) menjadi preset native `.xmp` Lightroom Mobile (`ProcessVersion 11.0`, RGB Tone Curves, 8-band HSL, Split Toning & Calibration) beserta arsip `.zip` siap impor |
 
 ---
 
@@ -99,7 +99,7 @@ Skill ini dipakai saat kamu ingin memproduksi atau menyempurnakan LUT lewat AI c
 - Menghasilkan beberapa tingkat kekuatan (`Soft`, `Standard`, `Strong`) dan varian rasa dari satu resep dasar secara konsisten.
 - Memeriksa kualitas matematis tiap file `.cube` secara otomatis (nilai finite di rentang `0..1` dan kurva abu-abu yang monotonik tanpa inversi tonal) sebelum dicoba di Resolve.
 - Mengekspor ulang seluruh pack ke grid 65 titik untuk kebutuhan mastering jika ukuran file lebih besar tidak menjadi masalah.
-- Mengonversi seluruh koleksi `.cube` menjadi preset `.xmp` Adobe Lightroom Mobile (dengan 3D `RGBTable` 32³ tersemat dan validasi *round-trip* 16-bit) dalam satu perintah.
+- Mengonversi seluruh koleksi `.cube` menjadi preset `.xmp` native Adobe Lightroom Mobile (`crs:Version="11.3"`, `ProcessVersion="11.0"`) yang kompatibel 100% pada foto **JPG/HEIC** maupun **RAW/DNG** dalam satu perintah.
 
 ---
 
@@ -154,21 +154,21 @@ npm install sharp
 
 ## Tentang LUT Pack
 
-Selain skill generator, repositori ini menyertakan **tiga arsip `.rar` terpisah** (dikompresi menggunakan RAR5 Solid agar masing-masing berada jauh di bawah batas 100 MB GitHub sehingga dapat langsung diunduh tanpa Git LFS). Ketiga folder hasil ekstrak (`LUT_Pack_Rec709/`, `LUT_Pack_2_Rec709/`, dan `LUT_Pack_LightRoomMobile/`) dimasukkan ke `.gitignore` agar repositori tetap ringan dan bersih.
+Selain skill generator, repositori ini menyertakan **tiga arsip `.rar` terpisah** (dikompresi menggunakan RAR5 Solid agar masing-masing berada jauh di bawah batas 100 MB GitHub sehingga dapat langsung diunduh tanpa Git LFS). Ketiga folder hasil ekstrak (`LUT_Pack_Rec709/`, `LUT_Pack_2_Rec709/`, dan `Lance_LUT_Pack_LightRoomMobile/`) dimasukkan ke `.gitignore` agar repositori tetap ringan dan bersih.
 
 | Arsip Unduhan | Ukuran | Target Aplikasi | Isi Paket |
 | :--- | :---: | :--- | :--- |
 | [`LUT_Pack_Rec709.rar`](LUT_Pack_Rec709.rar) | **48.6 MB** | DaVinci Resolve / NLE (`.cube`) | **143 file `.cube`** dalam **23 folder** look hasil generator `creative-lut-rec709` |
 | [`LUT_Pack_2_Rec709.rar`](LUT_Pack_2_Rec709.rar) | **34.7 MB** | DaVinci Resolve / NLE (`.cube`) | **101 file `.cube`** dalam **13 folder** kategori tambahan (Digicam, Fuji, Cafe, Cinematic Viral, ThreadLUT) |
-| [`LUT_Pack_LightRoomMobile.rar`](LUT_Pack_LightRoomMobile.rar) | **43.6 MB** | Adobe Lightroom Mobile & Desktop (`.xmp`) | **244 file preset `.xmp`** gabungan Pack 1 (`LUT_Pack_1_Rec709`) & Pack 2 (`LUT_Pack_2_Rec709`) dalam **36 folder** kategori |
+| [`LUT_Pack_LightRoomMobile.rar`](LUT_Pack_LightRoomMobile.rar) | **355 KB** | Adobe Lightroom Mobile & Desktop (`.xmp`) | **244 file preset `.xmp`** native (`LUT_Pack_1_Rec709` & `LUT_Pack_2_Rec709`) + **2 file `.zip`** impor massal di `00_IMPORT_SEKALIGUS_ZIP/` |
 
 | Spesifikasi Teknis | DaVinci Resolve (`.cube`) | Lightroom Mobile (`.xmp`) |
 | :--- | :--- | :--- |
-| Jumlah total | **244 file `.cube`** (36 folder) | **244 file `.xmp`** (36 grup preset `P1 - ...` & `P2 - ...`) |
-| Resolusi grid 3D LUT | 33×33×33 & sebagian 32³ / 64³ / 65³ di `13_ThreadLUT` | 32×32×32 (`kMaxDivisions3D` Adobe DNG SDK `RGBTable` via interpolasi tetrahedral) |
-| Domain & ruang warna | `0.0` – `1.0`, Display-referred Rec.709 Gamma 2.4 / sRGB | Display-referred sRGB / Rec.709 (kompatibel JPEG, HEIC, PNG, maupun RAW/DNG) |
-| Pengaturan intensitas | `Key > Key Output Gain` di node LUT | Slider **Amount / Intensitas (`0%` – `200%`)** bawaan preset Lightroom |
-| Interpolasi disarankan | Tetrahedral (setelah node CST Out) | Otomatis oleh mesin Adobe Camera Raw (`ProcessVersion 11.0`) |
+| Jumlah total | **244 file `.cube`** (36 folder) | **244 file `.xmp`** (36 folder kategori + 2 `.zip` siap impor sekaligus) |
+| Arsitektur warna | Tabel 3D LUT 33³ (dan sebagian 32³ / 64³ / 65³ di `13_ThreadLUT`) | Native ACR `ProcessVersion 11.0`: kurva `ToneCurvePV2012` Master & R/G/B + 8-band HSL + Split Toning + Calibration |
+| Domain & ruang warna | `0.0` – `1.0`, Display-referred Rec.709 Gamma 2.4 / sRGB | Kompatibel penuh untuk foto **JPG, HEIC, PNG**, maupun **RAW / DNG** |
+| Pengaturan intensitas & edit | `Key > Key Output Gain` di node LUT | Slider **Amount** preset + seluruh slider Light, Curve, HSL & Color Grading terbuka untuk diedit |
+| Lokasi setelah impor | Menu `LUTs` di halaman Color DaVinci Resolve | Menu **Presets > Yours > User Presets** di Lightroom Mobile |
 
 > [!NOTE]
 > Karena 3D LUT hanya memetakan warna dan kontras per piksel tanpa informasi spasial, efek seperti *film grain*, *halation*, dan *vignette* dapat ditambahkan melalui efek bawaan DaVinci Resolve atau tab **Effects** di Lightroom Mobile setelah menerapkan LUT/preset.
@@ -311,23 +311,24 @@ Pack tambahan ini berisi **101 file `.cube`** yang dikelompokkan ke dalam **13 f
 
 ---
 
-## Pack 3: `LUT_Pack_LightRoomMobile`
+## Pack 3: `Lance_LUT_Pack_LightRoomMobile`
 
-`LUT_Pack_LightRoomMobile` menyatukan seluruh **244 LUT** dari `LUT_Pack_Rec709` (143 LUT) dan `LUT_Pack_2_Rec709` (101 LUT) ke dalam satu folder preset **`.xmp`** siap pakai untuk **Adobe Lightroom Mobile (Android & iOS/iPadOS)**, **Lightroom Desktop**, dan **Adobe Camera Raw (Photoshop)**.
+`Lance_LUT_Pack_LightRoomMobile` menyatukan seluruh **244 LUT** dari `LUT_Pack_Rec709` (143 LUT) dan `LUT_Pack_2_Rec709` (101 LUT) ke dalam satu folder preset **`.xmp`** siap pakai untuk **Adobe Lightroom Mobile (Android & iOS/iPadOS)**, **Lightroom Desktop**, dan **Adobe Camera Raw (Photoshop)**.
 
 ### Keunggulan Format Preset `.xmp` Ini
 
-- **Bisa Diimpor Langsung di Lightroom Mobile Gratis:** Tidak memerlukan akun berbayar atau sinkronisasi cloud dari Lightroom Desktop.
-- **3D LUT Tersemat sebagai Creative Look (`crs:RGBTable`):** Seluruh transformasi warna 3D LUT disematkan langsung di dalam tag `<crs:Look>` sesuai spesifikasi Adobe DNG SDK (`32×32×32`, 16-bit delta).
-- **Semua Slider Edit Dasar Tetap Netral (`0`):** Berbeda dengan preset biasa yang mengubah angka *Exposure*, *Contrast*, *Temp/Tint*, atau *HSL*, seluruh slider pengeditan di Lightroom tetap berada di posisi `0`. Kamu bebas mengoreksi pencahayaan dan *white balance* foto tanpa merusak struktur warna LUT.
-- **Mendukung Slider Intensitas (`0%` – `200%`):** Setiap preset mendukung pengaturan kekuatan efek secara halus langsung dari slider **Amount** di Lightroom Mobile.
-- **Pengelompokan Grup Otomatis:** Saat diimpor, preset otomatis tersusun rapi ke dalam **36 grup kategori** dengan awalan `P1 - ...` (untuk Pack 1, 23 grup) dan `P2 - ...` (untuk Pack 2, 13 grup).
+- **100% Tampil di Daftar *User Presets* Lightroom Mobile (Android & iOS Gratis):** Menggunakan skema XMP native Lightroom (`Adobe XMP Core 5.6`, `crs:Version="11.3"`, `ProcessVersion="11.0"`, `crs:HasSettings="True"`), sehingga tidak disembunyikan oleh filter profil dan langsung muncul di **Presets > Yours > User Presets** begitu diimpor.
+- **Kompatibel Penuh untuk Foto JPG/HEIC Maupun RAW/DNG:** Memakai `IncrementalTemperature`/`Tint`, `CameraProfile="Default Color"`, dan `LensProfileSetup="LensDefaults"` tanpa mengunci profil lensa kamera tertentu.
+- **Ekstraksi Karakteristik 3D LUT Presisi Tanpa *Double-Counting*:** Setiap file `.cube` dianalisis secara matematis ke dalam kombinasi **Master + Per-Channel R/G/B Tone Curves (`ToneCurvePV2012*`)**, **Basic 2012 Tone**, **8-Band HSL Color Mixer**, **Split Toning**, dan **Camera Calibration** (termasuk deteksi otomatis B&W monokrom seperti *Fujifilm Acros Mono*).
+- **Seluruh Slider Terbuka & Super Ringan (~4 KB per file):** Setelah memilih preset, kamu bisa melihat dan memodifikasi langsung kurva warna, HSL, maupun Exposure sesuai selera, serta ukuran arsip seluruh 244 preset sangat ringan (**355 KB**).
 
-| Subfolder di `LUT_Pack_LightRoomMobile/` | Grup di Lightroom Mobile | Jumlah Preset | Sumber Konversi |
+| Isi `Lance_LUT_Pack_LightRoomMobile/` | Fungsi di Lightroom Mobile | Jumlah File | Sumber Konversi |
 | :--- | :--- | :---: | :--- |
-| `LUT_Pack_1_Rec709/01_Kodachrome_64` s/d `23_Fujifilm_Simulations` | `P1 - 01 Kodachrome 64` s/d `P1 - 23 Fujifilm Simulations` | **143 `.xmp`** | `LUT_Pack_Rec709` |
-| `LUT_Pack_2_Rec709/01_Dark_Aesthetic` s/d `13_ThreadLUT` | `P2 - 01 Dark Aesthetic` s/d `P2 - 13 ThreadLUT` | **101 `.xmp`** | `LUT_Pack_2_Rec709` |
-| `_daftar_preset.json` | — | Manifest JSON | Daftar pemetaan 244 preset & status validasi |
+| `00_IMPORT_SEKALIGUS_ZIP/LUT_Pack_1_Rec709_ALL.zip` | **Impor 1-klik** seluruh 143 preset Pack 1 ke *User Presets* | **1 `.zip` (143 `.xmp`)** | `LUT_Pack_Rec709` |
+| `00_IMPORT_SEKALIGUS_ZIP/LUT_Pack_2_Rec709_ALL.zip` | **Impor 1-klik** seluruh 101 preset Pack 2 ke *User Presets* | **1 `.zip` (101 `.xmp`)** | `LUT_Pack_2_Rec709` |
+| `LUT_Pack_1_Rec709/01_Kodachrome_64` s/d `23_Fujifilm_Simulations` | File `.xmp` per kategori jika ingin memilih preset tertentu saja | **143 `.xmp`** | `LUT_Pack_Rec709` |
+| `LUT_Pack_2_Rec709/01_Dark_Aesthetic` s/d `13_ThreadLUT` | File `.xmp` per kategori tambahan | **101 `.xmp`** | `LUT_Pack_2_Rec709` |
+| `_daftar_preset.json` | Manifest JSON daftar 244 preset & ringkasan parameter | **1 `.json`** | — |
 
 ---
 
@@ -385,56 +386,47 @@ Panduan ini berlaku untuk **Adobe Lightroom Mobile** di **Android** maupun **iOS
 
 ```mermaid
 flowchart LR
-    A["Unduh & Ekstrak LUT_Pack_LightRoomMobile.rar"] --> B["Pilih File .xmp atau Bungkus Folder ke .zip"]
+    A["Unduh & Ekstrak LUT_Pack_LightRoomMobile.rar"] --> B["Pilih ZIP di 00_IMPORT_SEKALIGUS_ZIP atau File .xmp"]
     B --> C["Lightroom Mobile: Presets > Yours > ⋯ > Import Presets"]
-    C --> D["Pilih Preset di Grup P1 / P2 & Atur Slider Amount"]
-    D --> E["Sesuaikan Light/WB & Tambah Grain/Vignette"]
+    C --> D["Buka User Presets, Pilih Preset & Atur Amount"]
+    D --> E["Sesuaikan Exposure/WB & Tambah Grain/Vignette"]
 ```
 
 ### A. Langkah Pemasangan (Import Preset ke Lightroom Mobile)
 
 1. **Unduh & Ekstrak Arsip**
-   - Unduh [`LUT_Pack_LightRoomMobile.rar`](LUT_Pack_LightRoomMobile.rar) ke HP atau PC kamu.
-   - Ekstrak file `.rar` tersebut:
+   - Unduh [`LUT_Pack_LightRoomMobile.rar`](LUT_Pack_LightRoomMobile.rar) (**355 KB**) ke HP atau PC kamu, lalu ekstrak:
      - **Android:** Gunakan aplikasi **RAR** atau **ZArchiver**.
-     - **iOS / iPadOS:** Gunakan aplikasi **iZip**, **Documents**, atau ekstrak di PC/Mac terlebih dahulu lalu kirim ke aplikasi **Files** (via AirDrop / kabel / Google Drive).
+     - **iOS / iPadOS:** Gunakan aplikasi **iZip**, **Documents**, atau ekstrak di PC/Mac lalu kirim ke aplikasi **Files**.
      - **Windows / macOS:** Gunakan **WinRAR**, **7-Zip**, atau **The Unarchiver**.
 
-2. **Metode 1 — Import Sekaligus Banyak Preset via File `.zip` (Paling Cepat & Disarankan)**
-   Lightroom Mobile mendukung impor ratusan file `.xmp` sekaligus dalam satu langkah apabila dikemas ke dalam format **`.zip`**:
-   - Pilih satu folder kategori (misalnya `03_Portra_400`) atau seluruh folder `LUT_Pack_1_Rec709` / `LUT_Pack_2_Rec709`, lalu kompres menjadi file **`.zip`**:
-     - *Di Android (ZArchiver):* Tahan folder > pilih **Compress to `*.zip`**.
-     - *Di iOS (aplikasi Files):* Tahan folder > pilih **Compress** (*Kompres*).
-     - *Di PC (opsional):* Klik kanan folder > **Compress to ZIP file** (atau jalankan `node creative-lut-rec709/scripts/build-lightroom-mobile.mjs` yang otomatis membuat file siap impor `00_IMPORT_SEKALIGUS_ZIP/LUT_Pack_1_Rec709_ALL.zip` dan `LUT_Pack_2_Rec709_ALL.zip`), lalu pindahkan file `.zip` ke HP.
-   - Buka aplikasi **Adobe Lightroom Mobile** dan buka satu foto apa saja di ruang edit.
-   - Geser menu bagian bawah ke kanan, ketuk **Presets** (*Preset*, ikon dua lingkaran bertumpuk).
-   - Pilih tab **Yours** (*Milik Anda*), lalu ketuk ikon titik tiga **`⋯`** di pojok kanan atas panel Preset > pilih **Import Presets** (*Impor Preset*).
-   - Pilih file **`.zip`** yang sudah dibuat. Lightroom akan otomatis mengimpor seluruh preset di dalamnya dan mengelompokkannya rapi ke dalam grup `P1 - ...` atau `P2 - ...`.
+2. **Metode 1 — Import Sekaligus via File `.zip` Siap Pakai (Paling Cepat & Disarankan)**
+   Di dalam hasil ekstrak sudah tersedia folder **`00_IMPORT_SEKALIGUS_ZIP/`** berisi dua file `.zip` siap impor (`LUT_Pack_1_Rec709_ALL.zip` dan `LUT_Pack_2_Rec709_ALL.zip`):
+   - Buka aplikasi **Adobe Lightroom Mobile** dan buka satu foto apa saja (JPG atau RAW) di ruang edit.
+   - Geser toolbar bawah ke menu **Presets** (*Preset*, ikon dua lingkaran bertumpuk).
+   - Pilih tab **Yours** (*Milik Anda*), ketuk ikon titik tiga **`⋯`** di pojok kanan atas panel Preset > pilih **Import Presets** (*Impor Preset*).
+   - Masuk ke folder `Lance_LUT_Pack_LightRoomMobile/00_IMPORT_SEKALIGUS_ZIP/`, lalu pilih **`LUT_Pack_1_Rec709_ALL.zip`** atau **`LUT_Pack_2_Rec709_ALL.zip`**.
+   - Seluruh preset akan langsung masuk dan tampil di dalam daftar **User Presets** (*Preset Pengguna*) terurut rapi sesuai nama look (misal `Kodachrome64_01_Standard`, `Portra400_01_Standard`, `Warm_Latte_709`, dst.).
 
-3. **Metode 2 — Import File `.xmp` Secara Langsung (Per Kategori / Pilihan)**
-   - Buka foto apa saja di **Lightroom Mobile** > ketuk menu **Presets** > tab **Yours** > ketuk **`⋯`** > **Import Presets**.
-   - Arahkan ke folder hasil ekstrak `LUT_Pack_LightRoomMobile/LUT_Pack_1_Rec709/<kategori>/` atau `LUT_Pack_2_Rec709/<kategori>/`.
-   - Pilih satu atau beberapa file **`.xmp`** sekaligus (tahan satu file lalu centang file lainnya dalam folder tersebut) > ketuk **Select / Open**.
-   - Preset langsung tersimpan secara permanen di akun/aplikasi Lightroom Mobile kamu di bawah grup kategorinya.
+3. **Metode 2 — Import File `.xmp` Pilihan Secara Langsung (Per Kategori)**
+   - Buka foto di **Lightroom Mobile** > menu **Presets** > tab **Yours** > ketuk **`⋯`** > **Import Presets**.
+   - Masuk ke folder kategori yang diinginkan di `Lance_LUT_Pack_LightRoomMobile/LUT_Pack_1_Rec709/<kategori>/` atau `LUT_Pack_2_Rec709/<kategori>/`.
+   - Pilih satu atau beberapa file **`.xmp`** sekaligus > ketuk **Select / Open**.
+   - Buka grup **User Presets** di tab **Yours** untuk melihat dan memakai preset yang baru diimpor *(tips: kamu bisa menekan lama / mengetuk `⋯` di samping preset untuk memindahkannya ke grup folder kustom buatanmu sendiri di Lightroom Mobile)*.
 
 ### B. Cara Pengaplikasian & Tips Grading di Lightroom Mobile
 
-1. **Gunakan pada Foto Standar (JPEG / HEIC / PNG) atau RAW/DNG**
-   - Seluruh preset berbasis ruang warna *display-referred* Rec.709 / sRGB, sehingga langsung bekerja akurat pada foto **JPEG / HEIC** dari kamera maupun smartphone, serta file **RAW / DNG** (disarankan profil dasar tetap `Adobe Color` atau `Camera Standard`, bukan profil flat/log mentah).
+1. **Kompatibel Langsung pada Foto JPG / HEIC / PNG maupun RAW / DNG**
+   - Setiap preset menggunakan profil warna netral (`Default Color`) dan pengaturan lensa default (`LensDefaults`), sehingga langsung bekerja mulus baik pada foto kamera HP (**JPG / HEIC**) maupun file kamera **RAW / DNG**.
 
-2. **Terapkan Preset & Atur Slider Intensitas (Amount `0` – `200`)**
-   - Buka foto > buka menu **Presets** > tab **Yours** > ketuk salah satu grup (misalnya `P1 - 03 Portra 400` atau `P2 - 06 Cozy Cafe`).
-   - Ketuk nama preset untuk melihat pratinjau langsung pada foto.
-   - **Ketuk sekali lagi pada preset yang sedang aktif** untuk membuka **Slider Amount (Intensitas)**:
-     - Geser ke **`50` – `75`** bila ingin tampilan lebih lembut dan natural (terutama untuk foto yang kontras aslinya sudah tinggi).
-     - Biarkan di **`100`** untuk karakter standar sesuai resep LUT.
-     - Geser di atas **`100` (hingga `200`)** untuk efek warna yang lebih dramatis, atau pilih varian `02 Soft` / `03 Strong` pada grup `P1`.
+2. **Terapkan Preset dari *User Presets* & Atur Intensitas**
+   - Buka foto > menu **Presets** > tab **Yours** > buka **User Presets**.
+   - Ketuk nama preset (misalnya `Portra400_01_Standard` atau `Warm_Latte_709`) untuk melihat perubahan warna secara langsung.
+   - Bila versi Lightroom Mobile kamu mendukung slider intensitas preset, **ketuk sekali lagi pada preset yang aktif** untuk menyesuaikan kekuatan efeknya, atau pilih varian `02_Soft` (lebih lembut) / `03_Strong` (lebih kuat) pada seri Pack 1.
    - Ketuk tanda centang **`✓`** untuk menerapkan preset.
 
-3. **Koreksi Exposure & White Balance Sesuai Kondisi Foto**
-   - Karena LUT tertanam di lapisan *Creative Look* tanpa mengubah slider dasar, buka tab **Light** (*Cahaya*) dan **Color** (*Warna*) untuk menyeimbangkan foto:
-     - Atur **Exposure**, **Highlights**, dan **Shadows** jika foto awal terlalu gelap (*underexposed*) atau terlalu terang (*overexposed*).
-     - Atur **Temp** dan **Tint** jika *white balance* foto asli terlalu kuning (lampu indoor) atau terlalu kebiruan (bayangan siang hari) agar *skin tone* jatuh tepat pada karakter preset.
+3. **Sesuaikan Exposure & White Balance dengan Mudah**
+   - Karena seluruh karakteristik LUT diterjemahkan ke dalam slider native Lightroom (*Light*, *Curve*, *Color/Temp/Tint*, *Color Mix/HSL*, dan *Color Grading*), kamu bebas membuka tab **Light** untuk menyesuaikan **Exposure** sesuai terang-gelapnya fotomu, atau tab **Color** untuk menggeser **Temp / Tint** bila pencahayaan asli terlalu kuning atau kebiruan.
 
 4. **Tambahkan Efek Film Analog (Grain & Vignette)**
    - Buka tab **Effects** (*Efek*) di Lightroom Mobile:
@@ -451,7 +443,7 @@ flowchart LR
 
 ```text
 LUT-agent-skill/
-├── .gitignore                              # Mengabaikan folder hasil ekstrak LUT_Pack_Rec709, LUT_Pack_2_Rec709 & LUT_Pack_LightRoomMobile
+├── .gitignore                              # Mengabaikan folder hasil ekstrak LUT pack (termasuk Lance_LUT_Pack_LightRoomMobile)
 ├── README.md
 ├── Preview/                                # Sample showcase Before/After + kurva warna Top 5 Editor's Picks
 │   ├── 01_Kodak_Portra_400.jpg
@@ -461,7 +453,7 @@ LUT-agent-skill/
 │   └── 05_Cozy_Cafe_Warm_Latte.jpg
 ├── LUT_Pack_Rec709.rar                     # Arsip RAR5 Pack 1 untuk DaVinci Resolve (48.6 MB, 143 file .cube)
 ├── LUT_Pack_2_Rec709.rar                   # Arsip RAR5 Pack 2 untuk DaVinci Resolve (34.7 MB, 101 file .cube)
-├── LUT_Pack_LightRoomMobile.rar            # Arsip RAR5 Preset Lightroom Mobile (43.6 MB, 244 file .xmp)
+├── LUT_Pack_LightRoomMobile.rar            # Arsip RAR5 Preset Lightroom Mobile (355 KB, 244 file .xmp + 2 bulk .zip)
 └── creative-lut-rec709/                    # Agent skill & generator Node.js
     ├── SKILL.md
     ├── PACK_README.md
