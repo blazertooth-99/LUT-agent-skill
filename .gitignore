@@ -1,3 +1,4 @@
-# Ignore LUT pack folders (distributed via compressed archive)
+# Ignore LUT pack folders (distributed via compressed .rar archives)
 LUT_Pack_Rec709/
 LUT_Pack_2_Rec709/
+LUT_Pack_LightRoomMobile/
