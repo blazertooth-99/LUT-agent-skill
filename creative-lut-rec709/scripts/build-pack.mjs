@@ -10,7 +10,7 @@ const arg = (name, def) => {
   const i = args.indexOf(`--${name}`);
   return i >= 0 ? args[i + 1] : def;
 };
-const OUT = path.resolve(arg('out', 'LUT_Pack_Rec709'));
+const OUT = path.resolve(arg('out', 'Lancea_LUT_Pack_Rec709'));
 const SIZE = parseInt(arg('size', '33'), 10);
 const ONLY = arg('only', null);
 const PREVIEWS = !args.includes('--no-previews');

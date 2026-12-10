@@ -11,8 +11,8 @@
 //
 // Usage (from the repo root):
 //   node creative-lut-rec709/scripts/build-lightroom-mobile.mjs
-//   node creative-lut-rec709/scripts/build-lightroom-mobile.mjs --out Lance_LUT_Pack_LightRoomMobile \
-//        --pack1 LUT_Pack_Rec709 --pack2 LUT_Pack_2_Rec709
+//   node creative-lut-rec709/scripts/build-lightroom-mobile.mjs --out Lancea_LUT_Pack_LightRoomMobile \
+//        --pack1 Lancea_LUT_Pack_Rec709 --pack2 Lancea_LUT_Pack_2_Rec709
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -32,10 +32,10 @@ const findPackDir = (explicit, candidates) => {
   }
   return path.resolve(ROOT, candidates[0]);
 };
-const OUT = path.resolve(ROOT, arg('out', 'Lance_LUT_Pack_LightRoomMobile'));
+const OUT = path.resolve(ROOT, arg('out', 'Lancea_LUT_Pack_LightRoomMobile'));
 const PACKS = [
-  { src: findPackDir(arg('pack1', null), ['Lancea_LUT_Pack_Rec709', 'Lance_LUT_Pack_Rec709', 'LUT_Pack_Rec709']), tag: 'P1', dir: 'LUT_Pack_1_Rec709', zip: 'LUT_Pack_1_Rec709_ALL.zip' },
-  { src: findPackDir(arg('pack2', null), ['Lance_LUT_Pack_2_Rec709', 'LUT_Pack_2_Rec709']), tag: 'P2', dir: 'LUT_Pack_2_Rec709', zip: 'LUT_Pack_2_Rec709_ALL.zip' },
+  { src: findPackDir(arg('pack1', null), ['Lancea_LUT_Pack_Rec709', 'Lance_LUT_Pack_Rec709', 'LUT_Pack_Rec709']), tag: 'P1', dir: 'Lancea_LUT_Pack_1_Rec709', zip: 'Lancea_LUT_Pack_1_Rec709_ALL.zip' },
+  { src: findPackDir(arg('pack2', null), ['Lancea_LUT_Pack_2_Rec709', 'Lance_LUT_Pack_2_Rec709', 'LUT_Pack_2_Rec709']), tag: 'P2', dir: 'Lancea_LUT_Pack_2_Rec709', zip: 'Lancea_LUT_Pack_2_Rec709_ALL.zip' },
 ];
 const ZIP_DIR = '00_IMPORT_SEKALIGUS_ZIP';
 
@@ -658,10 +658,10 @@ const splitCamel = (s) => s.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/([A-Za-
 const titleCase = (s) => s.replace(/\b([a-z])/g, (m) => m.toUpperCase());
 
 function presetName(stem) {
-  const m = stem.match(/^([A-Za-z0-9]+)_(\d{2})_(.+)$/);
-  if (m) return `${splitCamel(m[1])} - ${m[2]} ${m[3].replace(/_/g, ' ').replace(/\bplus(\d)/g, '+$1')}`;
-  const base = stem.replace(/_709$/, '').replace(/\s*Rec709$/i, '');
-  return titleCase(base.replace(/_/g, ' ').replace(/\s+/g, ' ').trim());
+  const clean = stem.replace(/^Lancea_/i, '').replace(/_?Rec709$/i, '').replace(/_709$/, '');
+  const m = clean.match(/^([A-Za-z0-9]+)_(\d{2})_(.+)$/);
+  if (m) return `Lancea ${splitCamel(m[1])} - ${m[2]} ${m[3].replace(/_/g, ' ').replace(/\bplus(\d)/g, '+$1')}`;
+  return `Lancea ${titleCase(splitCamel(clean).replace(/_/g, ' ').replace(/\s+/g, ' ').trim())}`;
 }
 
 function listCubes(dir) {
@@ -699,11 +699,12 @@ for (const pack of PACKS) {
 
     for (const file of cubes) {
       const stem = file.replace(/\.cube$/i, '');
+      const xmpStem = ('Lancea_' + stem.replace(/^Lancea_/i, '').replace(/_?Rec709$/i, '').replace(/_709$/, '')).replace(/\s+/g, '_');
       try {
         const lut = readCube(path.join(pack.src, cat, file));
         const params = fitCubeToLightroom(lut);
         const xmp = buildLightroomXmp(params);
-        let outName = `${stem.replace(/\s+/g, '_')}.xmp`;
+        let outName = `${xmpStem}.xmp`;
         if (globalNames.has(outName.toLowerCase())) {
           outName = `${pack.tag}_${outName}`;
         }

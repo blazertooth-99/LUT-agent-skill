@@ -502,8 +502,8 @@ export function expandLook(look) {
     const tag = v.name.replace(/\+/g, 'plus').replace(/[^A-Za-z0-9]+/g, '_').replace(/_+$/, '');
     return {
       name: v.name,
-      file: `${look.short}_${idx}_${tag}.cube`,
-      title: `${look.title} - ${v.name}`,
+      file: `Lancea_${look.short}_${idx}_${tag}Rec709.cube`,
+      title: `Lancea ${look.title} - ${v.name} (Rec.709)`,
       ops,
     };
   });

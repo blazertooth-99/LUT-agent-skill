@@ -1,8 +1,10 @@
-# Ignore LUT pack folders (distributed via compressed .rar archives)
+# Ignore unpacked LUT pack folders (distributed via compressed .rar archives)
 LUT_Pack_Rec709/
 LUT_Pack_2_Rec709/
 LUT_Pack_LightRoomMobile/
-Lancea_LUT_Pack_Rec709/
 Lance_LUT_Pack_Rec709/
 Lance_LUT_Pack_2_Rec709/
 Lance_LUT_Pack_LightRoomMobile/
+Lancea_LUT_Pack_Rec709/
+Lancea_LUT_Pack_2_Rec709/
+Lancea_LUT_Pack_LightRoomMobile/

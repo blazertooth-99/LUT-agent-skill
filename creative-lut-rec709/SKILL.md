@@ -56,20 +56,20 @@ cd creative-lut-rec709
 npm install            # optional, only for preview PNGs (sharp)
 
 # Build every look: 33-point cubes, previews, validation
-node scripts/build-pack.mjs --out ../LUT_Pack_Rec709
+node scripts/build-pack.mjs --out ../Lancea_LUT_Pack_Rec709
 
 # Build one look only (id = folder name in looks.mjs)
-node scripts/build-pack.mjs --out ../LUT_Pack_Rec709 --only 03_Portra_400
+node scripts/build-pack.mjs --out ../Lancea_LUT_Pack_Rec709 --only 03_Portra_400
 
 # Larger grid, no previews
-node scripts/build-pack.mjs --out ../LUT_Pack_65 --size 65 --no-previews
+node scripts/build-pack.mjs --out ../Lancea_LUT_Pack_65 --size 65 --no-previews
 ```
 
 Then copy `PACK_README.md` to the pack root as `README.md` and zip:
 
 ```powershell
-Copy-Item PACK_README.md ..\LUT_Pack_Rec709\README.md
-Compress-Archive -Path ..\LUT_Pack_Rec709 -DestinationPath ..\LUT_Pack_Rec709.zip -Force
+Copy-Item PACK_README.md ..\Lancea_LUT_Pack_Rec709\README.md
+Compress-Archive -Path ..\Lancea_LUT_Pack_Rec709 -DestinationPath ..\Lancea_LUT_Pack_Rec709.zip -Force
 ```
 
 Requirements: Node 18+. No other dependency for the LUTs themselves.
@@ -77,10 +77,10 @@ Requirements: Node 18+. No other dependency for the LUTs themselves.
 ## Output
 
 ```
-LUT_Pack_Rec709/
+Lancea_LUT_Pack_Rec709/
   01_Kodachrome_64/
-    Kodachrome64_01_Standard.cube
-    Kodachrome64_02_Soft.cube
+    Lancea_Kodachrome64_01_StandardRec709.cube
+    Lancea_Kodachrome64_02_SoftRec709.cube
     ...
     README.md            variant list for this look
   ...
@@ -89,25 +89,25 @@ LUT_Pack_Rec709/
   _validation.json         per-file validation result
 ```
 
-File naming: `<short>_<NN>_<Variant_Name>.cube`, NN follows variant order in `looks.mjs`.
+File naming: `Lancea_<short>_<NN>_<Variant_Name>Rec709.cube` (and `Lancea_<short>_<NN>_<Variant_Name>.xmp` for Lightroom Mobile), NN follows variant order in `looks.mjs`.
 
 ## Converting `.cube` LUTs to Lightroom Mobile presets (`.xmp`)
 
-`scripts/build-lightroom-mobile.mjs` converts all `.cube` LUTs across `LUT_Pack_Rec709`
-(143 LUTs) and `LUT_Pack_2_Rec709` (101 LUTs) into **244 Adobe Lightroom / Lightroom Mobile
-presets (`.xmp`)** inside a unified output folder (`Lance_LUT_Pack_LightRoomMobile`).
+`scripts/build-lightroom-mobile.mjs` converts all `.cube` LUTs across `Lancea_LUT_Pack_Rec709`
+(143 LUTs) and `Lancea_LUT_Pack_2_Rec709` (101 LUTs) into **244 Adobe Lightroom / Lightroom Mobile
+presets (`.xmp`)** inside a unified output folder (`Lancea_LUT_Pack_LightRoomMobile`).
 
 ### Usage (run from repo root)
 
 ```bash
-# Default: reads Pack 1 & Pack 2 -> writes Lance_LUT_Pack_LightRoomMobile
+# Default: reads Pack 1 & Pack 2 -> writes Lancea_LUT_Pack_LightRoomMobile
 node creative-lut-rec709/scripts/build-lightroom-mobile.mjs
 
 # Custom input/output paths
 node creative-lut-rec709/scripts/build-lightroom-mobile.mjs \
-  --out Lance_LUT_Pack_LightRoomMobile \
-  --pack1 LUT_Pack_Rec709 \
-  --pack2 LUT_Pack_2_Rec709
+  --out Lancea_LUT_Pack_LightRoomMobile \
+  --pack1 Lancea_LUT_Pack_Rec709 \
+  --pack2 Lancea_LUT_Pack_2_Rec709
 ```
 
 ### How `.cube` -> `.xmp` conversion works
@@ -141,26 +141,26 @@ so every preset appears reliably under **Presets > Yours > User Presets** and wo
      shifts with **Camera Calibration** (`ShadowTint`, `RedHue/Saturation`,
      `GreenHue/Saturation`, `BlueHue/Saturation`), and writes the band-specific residuals to
      `HueAdjustment*`, `SaturationAdjustment*`, and `LuminanceAdjustment*`.
-  3. Automatically detects monochrome / B&W LUTs (e.g. `Fujifilm_11_Acros_Mono.cube`,
-     `Cine_Film_Noir_BW_709.cube`), setting `crs:Saturation="-100"` while keeping per-band
+  3. Automatically detects monochrome / B&W LUTs (e.g. `Lancea_Fujifilm_11_Acros_MonoRec709.cube`,
+     `Lancea_Cine_Film_Noir_BWRec709.cube`), setting `crs:Saturation="-100"` while keeping per-band
      `LuminanceAdjustment*` channel filtering intact.
 
 ### Lightroom Mobile output layout
 
 ```
-Lance_LUT_Pack_LightRoomMobile/
+Lancea_LUT_Pack_LightRoomMobile/
   00_IMPORT_SEKALIGUS_ZIP/
-    LUT_Pack_1_Rec709_ALL.zip       all 143 Pack 1 .xmp presets for one-step mobile import
-    LUT_Pack_2_Rec709_ALL.zip       all 101 Pack 2 .xmp presets for one-step mobile import
-  LUT_Pack_1_Rec709/
-    01_Kodachrome_64/*.xmp          appears in User Presets by filename stem
+    Lancea_LUT_Pack_1_Rec709_ALL.zip   all 143 Pack 1 .xmp presets for one-step mobile import
+    Lancea_LUT_Pack_2_Rec709_ALL.zip   all 101 Pack 2 .xmp presets for one-step mobile import
+  Lancea_LUT_Pack_1_Rec709/
+    01_Kodachrome_64/Lancea_*.xmp      appears in User Presets as Lancea_<LookName>
     ...
-    23_Fujifilm_Simulations/*.xmp
-  LUT_Pack_2_Rec709/
-    01_Dark_Aesthetic/*.xmp
+    23_Fujifilm_Simulations/Lancea_*.xmp
+  Lancea_LUT_Pack_2_Rec709/
+    01_Dark_Aesthetic/Lancea_*.xmp
     ...
-    13_ThreadLUT/*.xmp
-  _daftar_preset.json               conversion manifest (244 presets, parameter summary, 0 failures)
+    13_LanceaLUT/Lancea_*.xmp
+  _daftar_preset.json                  conversion manifest (244 presets, parameter summary, 0 failures)
 ```
 
 ## Tone model

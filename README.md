@@ -2,7 +2,7 @@
 
 > **Made by [Lancea](https://github.com/blazertooth-99)** · Co-built & documented with **Gemini AI Agent**
 
-Repository ini berisi agent skill `creative-lut-rec709` untuk membuat, memodifikasi, dan mengonversi 3D LUT `.cube` ke preset Adobe Lightroom Mobile (`.xmp`), serta tiga paket siap pakai berisi **244 LUT / Preset** (**36 folder kategori**): dua pack `.cube` (`LUT_Pack_Rec709` dan `LUT_Pack_2_Rec709`) untuk DaVinci Resolve (setelah node CST Out ke Rec.709 / sRGB) dan satu pack gabungan `.xmp` (`Lance_LUT_Pack_LightRoomMobile`) untuk Adobe Lightroom Mobile (Android & iOS) maupun Lightroom Desktop / Camera Raw.
+Repository ini berisi agent skill `creative-lut-rec709` untuk membuat, memodifikasi, dan mengonversi 3D LUT `.cube` ke preset Adobe Lightroom Mobile (`.xmp`), serta tiga paket siap pakai berisi **244 LUT / Preset** (**36 folder kategori**): dua pack `.cube` (`Lancea_LUT_Pack_Rec709` dan `Lancea_LUT_Pack_2_Rec709`) untuk DaVinci Resolve (setelah node CST Out ke Rec.709 / sRGB) dan satu pack gabungan `.xmp` (`Lancea_LUT_Pack_LightRoomMobile`) untuk Adobe Lightroom Mobile (Android & iOS) maupun Lightroom Desktop / Camera Raw.
 
 ![LUT Count](https://img.shields.io/badge/LUTs%20%26%20Presets-244%20looks-111827?style=flat-square)
 ![Looks](https://img.shields.io/badge/Folders-36%20categories-1f2937?style=flat-square)
@@ -13,7 +13,7 @@ Repository ini berisi agent skill `creative-lut-rec709` untuk membuat, memodifik
 ![Made by](https://img.shields.io/badge/Made%20by-Lancea-4f46e5?style=flat-square)
 ![AI Agent](https://img.shields.io/badge/AI%20Agent-Gemini-2563eb?style=flat-square)
 
-[Visual Showcase (Top 5 Picks)](#visual-showcase--top-5-editors-picks) · [Tentang Skill](#tentang-skill) · [Kegunaan Skill](#kegunaan-skill) · [Instalasi Skill](#instalasi-skill) · [Tentang LUT Pack](#tentang-lut-pack) · [Pack 1: LUT_Pack_Rec709](#pack-1-lut_pack_rec709) · [Pack 2: LUT_Pack_2_Rec709](#pack-2-lut_pack_2_rec709) · [Pack 3: Lance_LUT_Pack_LightRoomMobile](#pack-3-lance_lut_pack_lightroommobile) · [Cara Pasang di DaVinci Resolve](#cara-pasang-di-davinci-resolve-after-cst-out) · [Cara Pasang & Aplikasi di Lightroom Mobile](#cara-pasang--aplikasi-di-lightroom-mobile) · [Credits](#credits)
+[Visual Showcase (Top 5 Picks)](#visual-showcase--top-5-editors-picks) · [Tentang Skill](#tentang-skill) · [Kegunaan Skill](#kegunaan-skill) · [Instalasi Skill](#instalasi-skill) · [Tentang LUT Pack](#tentang-lut-pack) · [Pack 1: Lancea_LUT_Pack_Rec709](#pack-1-lancea_lut_pack_rec709) · [Pack 2: Lancea_LUT_Pack_2_Rec709](#pack-2-lancea_lut_pack_2_rec709) · [Pack 3: Lancea_LUT_Pack_LightRoomMobile](#pack-3-lancea_lut_pack_lightroommobile) · [Cara Pasang di DaVinci Resolve](#cara-pasang-di-davinci-resolve-after-cst-out) · [Cara Pasang & Aplikasi di Lightroom Mobile](#cara-pasang--aplikasi-di-lightroom-mobile) · [Credits](#credits)
 
 ---
 
@@ -57,15 +57,15 @@ Ingin melihat langsung bagaimana koleksi **244 LUT & Preset** ini mengubah foto 
 
 ![Top Pick 05 - Cozy Cafe Warm Latte](Preview/05_Cozy_Cafe_Warm_Latte.jpg)
 
-| # | Top Pick Look | Karakter Utama | File DaVinci Resolve (`.cube`) | Grup & Preset Lightroom Mobile (`.xmp`) |
+| # | Top Pick Look | Karakter Utama | File DaVinci Resolve (`.cube`) | Preset Lightroom Mobile (`.xmp`) |
 | :---: | :--- | :--- | :--- | :--- |
-| **01** | **Kodak Portra 400** | Peach skin lembut, highlight pastel, hijau olive | `LUT_Pack_Rec709/03_Portra_400/Portra400_01_Standard.cube` | `P1 - 03 Portra 400` → `Portra400_01_Standard.xmp` |
-| **02** | **Kodachrome 64** | Kontras slide padat, merah/kuning kuat, langit cobalt | `LUT_Pack_Rec709/01_Kodachrome_64/Kodachrome64_01_Standard.cube` | `P1 - 01 Kodachrome 64` → `Kodachrome64_01_Standard.xmp` |
-| **03** | **Fujifilm Classic Neg** | Kontras street tegas, amber hangat & shadow cyan | `LUT_Pack_Rec709/23_Fujifilm_Simulations/Fujifilm_05_Classic_Negative.cube` | `P1 - 23 Fujifilm Simulations` → `Fujifilm_05_Classic_Negative.xmp` |
-| **04** | **Hollywood Blockbuster** | Split-tone teal & golden amber, skin-tone aman | `LUT_Pack_Rec709/15_Hollywood/Hollywood_04_Action_Blockbuster.cube` | `P1 - 15 Hollywood` → `Hollywood_04_Action_Blockbuster.xmp` |
-| **05** | **Cozy Cafe: Warm Latte** | Lifted mocha matte, krem karamel hangat | `LUT_Pack_2_Rec709/06_Cozy_Cafe/Warm_Latte_709.cube` | `P2 - 06 Cozy Cafe` → `Warm_Latte_709.xmp` |
+| **01** | **Kodak Portra 400** | Peach skin lembut, highlight pastel, hijau olive | `Lancea_LUT_Pack_Rec709/03_Portra_400/Lancea_Portra400_01_StandardRec709.cube` | `Lancea_Portra400_01_Standard.xmp` |
+| **02** | **Kodachrome 64** | Kontras slide padat, merah/kuning kuat, langit cobalt | `Lancea_LUT_Pack_Rec709/01_Kodachrome_64/Lancea_Kodachrome64_01_StandardRec709.cube` | `Lancea_Kodachrome64_01_Standard.xmp` |
+| **03** | **Fujifilm Classic Neg** | Kontras street tegas, amber hangat & shadow cyan | `Lancea_LUT_Pack_Rec709/23_Fujifilm_Simulations/Lancea_Fujifilm_05_Classic_NegativeRec709.cube` | `Lancea_Fujifilm_05_Classic_Negative.xmp` |
+| **04** | **Hollywood Blockbuster** | Split-tone teal & golden amber, skin-tone aman | `Lancea_LUT_Pack_Rec709/15_Hollywood/Lancea_Hollywood_04_Action_BlockbusterRec709.cube` | `Lancea_Hollywood_04_Action_Blockbuster.xmp` |
+| **05** | **Cozy Cafe: Warm Latte** | Lifted mocha matte, krem karamel hangat | `Lancea_LUT_Pack_2_Rec709/06_Cozy_Cafe/Lancea_Warm_LatteRec709.cube` | `Lancea_Warm_Latte.xmp` |
 
-> **Masih ada 239 variasi warna lainnya!** Kelima sampel di atas baru sebagian kecil dari total **244 LUT & Preset** (mulai dari *Portra 800*, *Velvia*, *Eterna*, *Dazzcam CCD*, *Digicam Y2K*, *Moody Aqua*, *Cine Netflix*, hingga *35 koleksi ThreadLUT*) yang bisa langsung kamu unduh di bagian [**Tentang LUT Pack**](#tentang-lut-pack).
+> **Masih ada 239 variasi warna lainnya!** Kelima sampel di atas baru sebagian kecil dari total **244 LUT & Preset** (mulai dari *Portra 800*, *Velvia*, *Eterna*, *Dazzcam CCD*, *Digicam Y2K*, *Moody Aqua*, *Cine Netflix*, hingga *35 koleksi eksklusif 13_LanceaLUT*) yang bisa langsung kamu unduh di bagian [**Tentang LUT Pack**](#tentang-lut-pack).
 
 ---
 
@@ -131,13 +131,13 @@ Kebutuhan minimal hanya **Node.js 18+**. Paket `sharp` bersifat opsional dan han
 cd creative-lut-rec709
 
 # Bangun seluruh pack (23 folder, 143 file .cube 33-point, validasi)
-node scripts/build-pack.mjs --out ../LUT_Pack_Rec709
+node scripts/build-pack.mjs --out ../Lancea_LUT_Pack_Rec709
 
 # Bangun ulang satu look saja setelah mengedit scripts/looks.mjs
-node scripts/build-pack.mjs --out ../LUT_Pack_Rec709 --only 03_Portra_400
+node scripts/build-pack.mjs --out ../Lancea_LUT_Pack_Rec709 --only 03_Portra_400
 
 # Bangun versi 65-point tanpa merender preview PNG
-node scripts/build-pack.mjs --out ../LUT_Pack_65 --size 65 --no-previews
+node scripts/build-pack.mjs --out ../Lancea_LUT_Pack_65 --size 65 --no-previews
 
 # Konversi seluruh .cube (Pack 1 & Pack 2) menjadi preset .xmp Lightroom Mobile (jalankan dari root repo)
 cd ..
@@ -154,18 +154,18 @@ npm install sharp
 
 ## Tentang LUT Pack
 
-Selain skill generator, repositori ini menyertakan **tiga arsip `.rar` terpisah** (dikompresi menggunakan RAR5 Solid agar masing-masing berada jauh di bawah batas 100 MB GitHub sehingga dapat langsung diunduh tanpa Git LFS). Ketiga folder hasil ekstrak (`LUT_Pack_Rec709/`, `LUT_Pack_2_Rec709/`, dan `Lance_LUT_Pack_LightRoomMobile/`) dimasukkan ke `.gitignore` agar repositori tetap ringan dan bersih.
+Selain skill generator, repositori ini menyertakan **tiga arsip `.rar` terpisah** (dikompresi menggunakan RAR5 Solid agar masing-masing berada jauh di bawah batas 100 MB GitHub sehingga dapat langsung diunduh tanpa Git LFS). Ketiga folder hasil ekstrak (`Lancea_LUT_Pack_Rec709/`, `Lancea_LUT_Pack_2_Rec709/`, dan `Lancea_LUT_Pack_LightRoomMobile/`) dimasukkan ke `.gitignore` agar repositori tetap ringan dan bersih.
 
 | Arsip Unduhan | Ukuran | Target Aplikasi | Isi Paket |
 | :--- | :---: | :--- | :--- |
-| [`LUT_Pack_Rec709.rar`](LUT_Pack_Rec709.rar) | **48.6 MB** | DaVinci Resolve / NLE (`.cube`) | **143 file `.cube`** dalam **23 folder** look hasil generator `creative-lut-rec709` |
-| [`LUT_Pack_2_Rec709.rar`](LUT_Pack_2_Rec709.rar) | **34.7 MB** | DaVinci Resolve / NLE (`.cube`) | **101 file `.cube`** dalam **13 folder** kategori tambahan (Digicam, Fuji, Cafe, Cinematic Viral, ThreadLUT) |
-| [`LUT_Pack_LightRoomMobile.rar`](LUT_Pack_LightRoomMobile.rar) | **355 KB** | Adobe Lightroom Mobile & Desktop (`.xmp`) | **244 file preset `.xmp`** native (`LUT_Pack_1_Rec709` & `LUT_Pack_2_Rec709`) + **2 file `.zip`** impor massal di `00_IMPORT_SEKALIGUS_ZIP/` |
+| [`Lancea_LUT_Pack_Rec709.rar`](Lancea_LUT_Pack_Rec709.rar) | **48.5 MB** | DaVinci Resolve / NLE (`.cube`) | **143 file `Lancea_*Rec709.cube`** dalam **23 folder** look hasil generator `creative-lut-rec709` |
+| [`Lancea_LUT_Pack_2_Rec709.rar`](Lancea_LUT_Pack_2_Rec709.rar) | **34.9 MB** | DaVinci Resolve / NLE (`.cube`) | **101 file `Lancea_*Rec709.cube`** dalam **13 folder** kategori tambahan (Digicam, Fuji, Cafe, Cinematic Viral, `13_LanceaLUT`) |
+| [`Lancea_LUT_Pack_LightRoomMobile.rar`](Lancea_LUT_Pack_LightRoomMobile.rar) | **366 KB** | Adobe Lightroom Mobile & Desktop (`.xmp`) | **244 file preset `Lancea_*.xmp`** native + **2 file `.zip`** impor massal di `00_IMPORT_SEKALIGUS_ZIP/` |
 
 | Spesifikasi Teknis | DaVinci Resolve (`.cube`) | Lightroom Mobile (`.xmp`) |
 | :--- | :--- | :--- |
-| Jumlah total | **244 file `.cube`** (36 folder) | **244 file `.xmp`** (36 folder kategori + 2 `.zip` siap impor sekaligus) |
-| Arsitektur warna | Tabel 3D LUT 33³ (dan sebagian 32³ / 64³ / 65³ di `13_ThreadLUT`) | Native ACR `ProcessVersion 11.0`: kurva `ToneCurvePV2012` Master & R/G/B + 8-band HSL + Split Toning + Calibration |
+| Jumlah total | **244 file `Lancea_*Rec709.cube`** (36 folder) | **244 file `Lancea_*.xmp`** (36 folder kategori + 2 `.zip` siap impor sekaligus) |
+| Arsitektur warna | Tabel 3D LUT 33³ (dan sebagian 16³ / 32³ / 64³ di `13_LanceaLUT`) | Native ACR `ProcessVersion 11.0`: kurva `ToneCurvePV2012` Master & R/G/B + 8-band HSL + Split Toning + Calibration |
 | Domain & ruang warna | `0.0` – `1.0`, Display-referred Rec.709 Gamma 2.4 / sRGB | Kompatibel penuh untuk foto **JPG, HEIC, PNG**, maupun **RAW / DNG** |
 | Pengaturan intensitas & edit | `Key > Key Output Gain` di node LUT | Slider **Amount** preset + seluruh slider Light, Curve, HSL & Color Grading terbuka untuk diedit |
 | Lokasi setelah impor | Menu `LUTs` di halaman Color DaVinci Resolve | Menu **Presets > Yours > User Presets** di Lightroom Mobile |
@@ -175,9 +175,9 @@ Selain skill generator, repositori ini menyertakan **tiga arsip `.rar` terpisah*
 
 ---
 
-## Pack 1: `LUT_Pack_Rec709`
+## Pack 1: `Lancea_LUT_Pack_Rec709`
 
-Pack pertama berisi **143 file `.cube`** dalam **23 folder look** yang dibangun dari generator `creative-lut-rec709`. Untuk folder `01` hingga `22`, setiap look membawa **6 variasi**:
+Pack pertama berisi **143 file `.cube`** (`Lancea_<Look>_<NN>_<Varian>Rec709.cube`) dalam **23 folder look** yang dibangun dari generator `creative-lut-rec709`. Untuk folder `01` hingga `22`, setiap look membawa **6 variasi**:
 
 1. `01_Standard` sebagai karakter utama (100%).
 2. `02_Soft` pada kekuatan 60%, cocok untuk footage yang sudah kontras atau terang.
@@ -234,86 +234,86 @@ Folder `23_Fujifilm_Simulations` berisi 11 simulasi terpisah:
 
 | # | File | Karakter |
 | :---: | :--- | :--- |
-| 01 | `Fujifilm_01_Provia_Standard.cube` | Standar serbaguna dengan kontras dan saturasi ringan |
-| 02 | `Fujifilm_02_Velvia_Vivid.cube` | Kontras tinggi, merah, hijau, dan biru sangat jenuh untuk lanskap |
-| 03 | `Fujifilm_03_Astia_Soft.cube` | Kontras halus, warna kulit lembut, biru dan hijau tetap segar |
-| 04 | `Fujifilm_04_Classic_Chrome.cube` | Dokumenter, saturasi turun, shadow dingin, merah dan biru diredam |
-| 05 | `Fujifilm_05_Classic_Negative.cube` | Kontras tegas, kurva merah dan biru bergeser khas film negatif klasik |
-| 06 | `Fujifilm_06_Eterna_Cinema.cube` | Kontras rendah, highlight lembut, saturasi rendah untuk sinema |
-| 07 | `Fujifilm_07_Eterna_Bleach_Bypass.cube` | Kontras tinggi dengan saturasi sangat rendah, nuansa metalik |
-| 08 | `Fujifilm_08_Pro_Neg_Hi.cube` | Potret studio dengan kontras sedikit lebih tajam dan kulit bersih |
-| 09 | `Fujifilm_09_Nostalgic_Neg.cube` | Hangat bernuansa amber di highlight dengan bayangan lembut |
-| 10 | `Fujifilm_10_Reala_Ace.cube` | Reproduksi warna netral dan seimbang dengan sedikit kehangatan kulit |
-| 11 | `Fujifilm_11_Acros_Mono.cube` | Hitam putih berkarakter dengan kontras padat dan channel mix halus |
+| 01 | `Lancea_Fujifilm_01_Provia_StandardRec709.cube` | Standar serbaguna dengan kontras dan saturasi ringan |
+| 02 | `Lancea_Fujifilm_02_Velvia_VividRec709.cube` | Kontras tinggi, merah, hijau, dan biru sangat jenuh untuk lanskap |
+| 03 | `Lancea_Fujifilm_03_Astia_SoftRec709.cube` | Kontras halus, warna kulit lembut, biru dan hijau tetap segar |
+| 04 | `Lancea_Fujifilm_04_Classic_ChromeRec709.cube` | Dokumenter, saturasi turun, shadow dingin, merah dan biru diredam |
+| 05 | `Lancea_Fujifilm_05_Classic_NegativeRec709.cube` | Kontras tegas, kurva merah dan biru bergeser khas film negatif klasik |
+| 06 | `Lancea_Fujifilm_06_Eterna_CinemaRec709.cube` | Kontras rendah, highlight lembut, saturasi rendah untuk sinema |
+| 07 | `Lancea_Fujifilm_07_Eterna_Bleach_BypassRec709.cube` | Kontras tinggi dengan saturasi sangat rendah, nuansa metalik |
+| 08 | `Lancea_Fujifilm_08_Pro_Neg_HiRec709.cube` | Potret studio dengan kontras sedikit lebih tajam dan kulit bersih |
+| 09 | `Lancea_Fujifilm_09_Nostalgic_NegRec709.cube` | Hangat bernuansa amber di highlight dengan bayangan lembut |
+| 10 | `Lancea_Fujifilm_10_Reala_AceRec709.cube` | Reproduksi warna netral dan seimbang dengan sedikit kehangatan kulit |
+| 11 | `Lancea_Fujifilm_11_Acros_MonoRec709.cube` | Hitam putih berkarakter dengan kontras padat dan channel mix halus |
 
 ---
 
-## Pack 2: `LUT_Pack_2_Rec709`
+## Pack 2: `Lancea_LUT_Pack_2_Rec709`
 
-Pack tambahan ini berisi **101 file `.cube`** yang dikelompokkan ke dalam **13 folder kategori**, mencakup estetika modern media sosial, kamera CCD/digicam, simulasi Dazzcam & Fujifilm, preset kafe/travel/portrait/landscape, look sinematik viral, serta koleksi `13_ThreadLUT` (`Thread_*.cube`).
+Pack kedua berisi **101 file `.cube`** (`Lancea_*Rec709.cube`) yang dikelompokkan ke dalam **13 folder kategori**, mencakup estetika modern media sosial, kamera CCD/digicam, simulasi Dazzcam & Fujifilm, preset kafe/travel/portrait/landscape, look sinematik viral, serta koleksi tanda tangan **`13_LanceaLUT`** (35 LUT kustom eksklusif).
 
-| # | Folder | Jumlah | Daftar LUT / Karakter |
+| # | Folder | Jumlah | Daftar LUT (`.cube`: `Lancea_<Nama>Rec709` · `.xmp`: `Lancea_<Nama>`) |
 | :---: | :--- | :---: | :--- |
-| 01 | `01_Dark_Aesthetic` | 5 | `Cyber_Neon_Night_709`, `Dark_Academia_709`, `Dark_Mono_Cinematic_709`, `Dark_Noir_Teal_709`, `Midnight_Blue_709` |
-| 02 | `02_Dazzcam_Inspired` | 4 | `Dazz_135_NS_709`, `Dazz_CCD_Flash_709`, `Dazz_Classic_D_709`, `Dazz_Night_Pop_709` |
-| 03 | `03_Fuji_Film_Inspired` | 6 | `Fuji_Classic_Neg_709`, `Fuji_Eterna_Cinema_709`, `Fuji_Pro_400H_Pastel_709`, `Fuji_Provia_Natural_709`, `Fuji_Superia_400_709`, `Fuji_Velvia_Vivid_709` |
-| 04 | `04_Digicam` | 4 | `Digicam_CCD_2005_709`, `Digicam_Compact_Cool_709`, `Digicam_Flash_Snapshot_709`, `Digicam_Y2K_Soft_709` |
-| 05 | `05_Moody_Grain` | 4 | `Moody_Blue_Hour_709`, `Moody_Desat_Matte_709`, `Moody_Forest_709`, `Moody_Warm_Ember_709` |
-| 06 | `06_Cozy_Cafe` | 5 | `Brown_Sugar_Film_709`, `Creamy_Matcha_709`, `Golden_Hour_Cafe_709`, `Rainy_Cafe_Window_709`, `Warm_Latte_709` |
-| 07 | `07_Retro` | 4 | `Retro_70s_Sunburn_709`, `Retro_80s_Kodachrome_709`, `Retro_90s_Polaroid_709`, `Retro_Faded_Magenta_709` |
-| 08 | `08_Vintage` | 4 | `Vintage_Kodak_Gold_200_709`, `Vintage_Old_Photograph_709`, `Vintage_Portra_Fade_709`, `Vintage_Sepia_Warm_709` |
-| 09 | `09_Portrait_Preset` | 6 | `Portrait_Bright_Airy_709`, `Portrait_Cinematic_Skin_709`, `Portrait_Clean_Natural_709`, `Portrait_Moody_Teal_Orange_709`, `Portrait_Soft_Pastel_Matte_709`, `Portrait_Warm_Glow_709` |
-| 10 | `10_Landscape` | 6 | `Landscape_Autumn_Warm_709`, `Landscape_Golden_Hour_709`, `Landscape_Misty_Forest_709`, `Landscape_Moody_Mountain_709`, `Landscape_Tropical_Ocean_709`, `Landscape_Vivid_Nature_709` |
-| 11 | `11_Travel` | 6 | `Travel_Bali_Tropical_709`, `Travel_City_Night_Lights_709`, `Travel_Mediterranean_Sun_709`, `Travel_Nordic_Cool_709`, `Travel_Vibrant_Journal_709`, `Travel_Warm_Film_Diary_709` |
-| 12 | `12_Cinematic_Viral` | 12 | `Aesthetic_Sunset_Orange_Pink_709`, `Aesthetic_Vlog_Clean_Bright_709`, `Cine_Bleach_Bypass_709`, `Cine_Film_Noir_BW_709`, `Cine_Golden_Hollywood_709`, `Cine_Green_Teal_Sci_Fi_709`, `Cine_Kodak_Vision_Warm_709`, `Cine_Matte_Fade_709`, `Cine_Neon_Noir_Night_709`, `Cine_Netflix_Moody_709`, `Cine_Pastel_Symmetry_709`, `Cine_Teal_Orange_Blockbuster_709` |
-| 13 | `13_ThreadLUT` | 35 | Koleksi 35 LUT `Thread_*.cube` (termasuk `Thread_airy`, `Thread_daylight neutral`, `Thread_warm`, `Thread_insta`, `Thread_insta2`, serta seri lokasi `Thread_*Rec709.cube`) |
+| 01 | `01_Dark_Aesthetic` | 5 | `Lancea_Cyber_Neon_Night`, `Lancea_Dark_Academia`, `Lancea_Dark_Mono_Cinematic`, `Lancea_Dark_Noir_Teal`, `Lancea_Midnight_Blue` |
+| 02 | `02_Dazzcam_Inspired` | 4 | `Lancea_Dazz_135_NS`, `Lancea_Dazz_CCD_Flash`, `Lancea_Dazz_Classic_D`, `Lancea_Dazz_Night_Pop` |
+| 03 | `03_Fuji_Film_Inspired` | 6 | `Lancea_Fuji_Classic_Neg`, `Lancea_Fuji_Eterna_Cinema`, `Lancea_Fuji_Pro_400H_Pastel`, `Lancea_Fuji_Provia_Natural`, `Lancea_Fuji_Superia_400`, `Lancea_Fuji_Velvia_Vivid` |
+| 04 | `04_Digicam` | 4 | `Lancea_Digicam_CCD_2005`, `Lancea_Digicam_Compact_Cool`, `Lancea_Digicam_Flash_Snapshot`, `Lancea_Digicam_Y2K_Soft` |
+| 05 | `05_Moody_Grain` | 4 | `Lancea_Moody_Blue_Hour`, `Lancea_Moody_Desat_Matte`, `Lancea_Moody_Forest`, `Lancea_Moody_Warm_Ember` |
+| 06 | `06_Cozy_Cafe` | 5 | `Lancea_Brown_Sugar_Film`, `Lancea_Creamy_Matcha`, `Lancea_Golden_Hour_Cafe`, `Lancea_Rainy_Cafe_Window`, `Lancea_Warm_Latte` |
+| 07 | `07_Retro` | 4 | `Lancea_Retro_70s_Sunburn`, `Lancea_Retro_80s_Kodachrome`, `Lancea_Retro_90s_Polaroid`, `Lancea_Retro_Faded_Magenta` |
+| 08 | `08_Vintage` | 4 | `Lancea_Vintage_Kodak_Gold_200`, `Lancea_Vintage_Old_Photograph`, `Lancea_Vintage_Portra_Fade`, `Lancea_Vintage_Sepia_Warm` |
+| 09 | `09_Portrait_Preset` | 6 | `Lancea_Portrait_Bright_Airy`, `Lancea_Portrait_Cinematic_Skin`, `Lancea_Portrait_Clean_Natural`, `Lancea_Portrait_Moody_Teal_Orange`, `Lancea_Portrait_Soft_Pastel_Matte`, `Lancea_Portrait_Warm_Glow` |
+| 10 | `10_Landscape` | 6 | `Lancea_Landscape_Autumn_Warm`, `Lancea_Landscape_Golden_Hour`, `Lancea_Landscape_Misty_Forest`, `Lancea_Landscape_Moody_Mountain`, `Lancea_Landscape_Tropical_Ocean`, `Lancea_Landscape_Vivid_Nature` |
+| 11 | `11_Travel` | 6 | `Lancea_Travel_Bali_Tropical`, `Lancea_Travel_City_Night_Lights`, `Lancea_Travel_Mediterranean_Sun`, `Lancea_Travel_Nordic_Cool`, `Lancea_Travel_Vibrant_Journal`, `Lancea_Travel_Warm_Film_Diary` |
+| 12 | `12_Cinematic_Viral` | 12 | `Lancea_Aesthetic_Sunset_Orange_Pink`, `Lancea_Aesthetic_Vlog_Clean_Bright`, `Lancea_Cine_Bleach_Bypass`, `Lancea_Cine_Film_Noir_BW`, `Lancea_Cine_Golden_Hollywood`, `Lancea_Cine_Green_Teal_Sci_Fi`, `Lancea_Cine_Kodak_Vision_Warm`, `Lancea_Cine_Matte_Fade`, `Lancea_Cine_Neon_Noir_Night`, `Lancea_Cine_Netflix_Moody`, `Lancea_Cine_Pastel_Symmetry`, `Lancea_Cine_Teal_Orange_Blockbuster` |
+| 13 | `13_LanceaLUT` | 35 | Koleksi tanda tangan 35 LUT kustom `Lancea_<CustomName>Rec709.cube` / `Lancea_<CustomName>.xmp` (mulai dari *CloudAiry*, *WarmVelvet*, *MidnightSlate*, *CrystalTeal*, *SunsetEmber*, hingga *PureCinema*) |
 
 <details>
-<summary>Lihat daftar lengkap 35 LUT di <code>13_ThreadLUT</code></summary>
+<summary>Lihat daftar lengkap 35 LUT kustom di <code>13_LanceaLUT</code></summary>
 
-- `Thread_airy.cube`
-- `Thread_AnonRec709.cube`
-- `Thread_BayaganRec709.cube`
-- `Thread_BayamonRec709.cube`
-- `Thread_BukanaRec709.cube`
-- `Thread_CamuyRec709.cube`
-- `Thread_CoamoRec709.cube`
-- `Thread_CocalRec709.cube`
-- `Thread_ColoradoRec709.cube`
-- `Thread_CruzRec709.cube`
-- `Thread_CulebraRec709.cube`
-- `Thread_CuyonRec709.cube`
-- `Thread_daylight neutral.cube`
-- `Thread_DeseadoRec709.cube`
-- `Thread_DulceRec709.cube`
-- `Thread_FajardoRec709.cube`
-- `Thread_GrandeRec709.cube`
-- `Thread_Guayo Rec709.cube`
-- `Thread_GuraboRec709.cube`
-- `Thread_IndioRec709.cube`
-- `Thread_insta.cube`
-- `Thread_insta2.cube`
-- `Thread_JuanRec709.cube`
-- `Thread_LimayRec709.cube`
-- `Thread_LoizaRec709.cube`
-- `Thread_MajadaRec709.cube`
-- `Thread_MaltildeRec709.cube`
-- `Thread_PastilloRec709.cube`
-- `Thread_PlataRec709.cube`
-- `Thread_SabanaRec709.cube`
-- `Thread_SantoRec709.cube`
-- `Thread_TanamaRec709.cube`
-- `Thread_UsabonRec709.cube`
-- `Thread_ViviRec709.cube`
-- `Thread_warm.cube`
+- `Lancea_AmberDaylightRec709.cube` (`Lancea_AmberDaylight.xmp`)
+- `Lancea_ArcticShadowRec709.cube` (`Lancea_ArcticShadow.xmp`)
+- `Lancea_AutumnCedarRec709.cube` (`Lancea_AutumnCedar.xmp`)
+- `Lancea_CanyonGoldRec709.cube` (`Lancea_CanyonGold.xmp`)
+- `Lancea_CleanSocialRec709.cube` (`Lancea_CleanSocial.xmp`)
+- `Lancea_ClearSkyRec709.cube` (`Lancea_ClearSky.xmp`)
+- `Lancea_CloudAiryRec709.cube` (`Lancea_CloudAiry.xmp`)
+- `Lancea_CobaltNightRec709.cube` (`Lancea_CobaltNight.xmp`)
+- `Lancea_CopperCineRec709.cube` (`Lancea_CopperCine.xmp`)
+- `Lancea_CrystalTealRec709.cube` (`Lancea_CrystalTeal.xmp`)
+- `Lancea_GlacierCoolRec709.cube` (`Lancea_GlacierCool.xmp`)
+- `Lancea_GoldenBreezeRec709.cube` (`Lancea_GoldenBreeze.xmp`)
+- `Lancea_HoneyGlowRec709.cube` (`Lancea_HoneyGlow.xmp`)
+- `Lancea_IndigoDriftRec709.cube` (`Lancea_IndigoDrift.xmp`)
+- `Lancea_LuminousSkinRec709.cube` (`Lancea_LuminousSkin.xmp`)
+- `Lancea_MidnightSlateRec709.cube` (`Lancea_MidnightSlate.xmp`)
+- `Lancea_MistyHarborRec709.cube` (`Lancea_MistyHarbor.xmp`)
+- `Lancea_NordicBreezeRec709.cube` (`Lancea_NordicBreeze.xmp`)
+- `Lancea_ObsidianMoodRec709.cube` (`Lancea_ObsidianMood.xmp`)
+- `Lancea_OceanicBlueRec709.cube` (`Lancea_OceanicBlue.xmp`)
+- `Lancea_PearlCoastRec709.cube` (`Lancea_PearlCoast.xmp`)
+- `Lancea_PrimeNeutralRec709.cube` (`Lancea_PrimeNeutral.xmp`)
+- `Lancea_PureCinemaRec709.cube` (`Lancea_PureCinema.xmp`)
+- `Lancea_RusticAmberRec709.cube` (`Lancea_RusticAmber.xmp`)
+- `Lancea_SatinEditorialRec709.cube` (`Lancea_SatinEditorial.xmp`)
+- `Lancea_SilverMatteRec709.cube` (`Lancea_SilverMatte.xmp`)
+- `Lancea_SoftDaylightRec709.cube` (`Lancea_SoftDaylight.xmp`)
+- `Lancea_SteelTwilightRec709.cube` (`Lancea_SteelTwilight.xmp`)
+- `Lancea_StormCinemaRec709.cube` (`Lancea_StormCinema.xmp`)
+- `Lancea_SunlitIvoryRec709.cube` (`Lancea_SunlitIvory.xmp`)
+- `Lancea_SunsetEmberRec709.cube` (`Lancea_SunsetEmber.xmp`)
+- `Lancea_TerraFilmRec709.cube` (`Lancea_TerraFilm.xmp`)
+- `Lancea_TrueHorizonRec709.cube` (`Lancea_TrueHorizon.xmp`)
+- `Lancea_VelvetBronzeRec709.cube` (`Lancea_VelvetBronze.xmp`)
+- `Lancea_WarmVelvetRec709.cube` (`Lancea_WarmVelvet.xmp`)
 
 </details>
 
 ---
 
-## Pack 3: `Lance_LUT_Pack_LightRoomMobile`
+## Pack 3: `Lancea_LUT_Pack_LightRoomMobile`
 
-`Lance_LUT_Pack_LightRoomMobile` menyatukan seluruh **244 LUT** dari `LUT_Pack_Rec709` (143 LUT) dan `LUT_Pack_2_Rec709` (101 LUT) ke dalam satu folder preset **`.xmp`** siap pakai untuk **Adobe Lightroom Mobile (Android & iOS/iPadOS)**, **Lightroom Desktop**, dan **Adobe Camera Raw (Photoshop)**.
+`Lancea_LUT_Pack_LightRoomMobile` menyatukan seluruh **244 LUT** dari `Lancea_LUT_Pack_Rec709` (143 LUT) dan `Lancea_LUT_Pack_2_Rec709` (101 LUT) ke dalam satu folder preset **`Lancea_*.xmp`** siap pakai untuk **Adobe Lightroom Mobile (Android & iOS/iPadOS)**, **Lightroom Desktop**, dan **Adobe Camera Raw (Photoshop)**.
 
 ### Keunggulan Format Preset `.xmp` Ini
 
@@ -322,12 +322,12 @@ Pack tambahan ini berisi **101 file `.cube`** yang dikelompokkan ke dalam **13 f
 - **Ekstraksi Karakteristik 3D LUT Presisi Tanpa *Double-Counting*:** Setiap file `.cube` dianalisis secara matematis ke dalam kombinasi **Master + Per-Channel R/G/B Tone Curves (`ToneCurvePV2012*`)**, **Basic 2012 Tone**, **8-Band HSL Color Mixer**, **Split Toning**, dan **Camera Calibration** (termasuk deteksi otomatis B&W monokrom seperti *Fujifilm Acros Mono*).
 - **Seluruh Slider Terbuka & Super Ringan (~4 KB per file):** Setelah memilih preset, kamu bisa melihat dan memodifikasi langsung kurva warna, HSL, maupun Exposure sesuai selera, serta ukuran arsip seluruh 244 preset sangat ringan (**355 KB**).
 
-| Isi `Lance_LUT_Pack_LightRoomMobile/` | Fungsi di Lightroom Mobile | Jumlah File | Sumber Konversi |
+| Isi `Lancea_LUT_Pack_LightRoomMobile/` | Fungsi di Lightroom Mobile | Jumlah File | Sumber Konversi |
 | :--- | :--- | :---: | :--- |
-| `00_IMPORT_SEKALIGUS_ZIP/LUT_Pack_1_Rec709_ALL.zip` | **Impor 1-klik** seluruh 143 preset Pack 1 ke *User Presets* | **1 `.zip` (143 `.xmp`)** | `LUT_Pack_Rec709` |
-| `00_IMPORT_SEKALIGUS_ZIP/LUT_Pack_2_Rec709_ALL.zip` | **Impor 1-klik** seluruh 101 preset Pack 2 ke *User Presets* | **1 `.zip` (101 `.xmp`)** | `LUT_Pack_2_Rec709` |
-| `LUT_Pack_1_Rec709/01_Kodachrome_64` s/d `23_Fujifilm_Simulations` | File `.xmp` per kategori jika ingin memilih preset tertentu saja | **143 `.xmp`** | `LUT_Pack_Rec709` |
-| `LUT_Pack_2_Rec709/01_Dark_Aesthetic` s/d `13_ThreadLUT` | File `.xmp` per kategori tambahan | **101 `.xmp`** | `LUT_Pack_2_Rec709` |
+| `00_IMPORT_SEKALIGUS_ZIP/Lancea_LUT_Pack_1_Rec709_ALL.zip` | **Impor 1-klik** seluruh 143 preset Pack 1 ke *User Presets* | **1 `.zip` (143 `.xmp`)** | `Lancea_LUT_Pack_Rec709` |
+| `00_IMPORT_SEKALIGUS_ZIP/Lancea_LUT_Pack_2_Rec709_ALL.zip` | **Impor 1-klik** seluruh 101 preset Pack 2 ke *User Presets* | **1 `.zip` (101 `.xmp`)** | `Lancea_LUT_Pack_2_Rec709` |
+| `Lancea_LUT_Pack_1_Rec709/01_Kodachrome_64` s/d `23_Fujifilm_Simulations` | File `Lancea_*.xmp` per kategori jika ingin memilih preset tertentu saja | **143 `.xmp`** | `Lancea_LUT_Pack_Rec709` |
+| `Lancea_LUT_Pack_2_Rec709/01_Dark_Aesthetic` s/d `13_LanceaLUT` | File `Lancea_*.xmp` per kategori tambahan | **101 `.xmp`** | `Lancea_LUT_Pack_2_Rec709` |
 | `_daftar_preset.json` | Manifest JSON daftar 244 preset & ringkasan parameter | **1 `.json`** | — |
 
 ---
@@ -351,9 +351,9 @@ flowchart LR
 ### Langkah Pemasangan
 
 1. **Unduh & Ekstrak LUT ke folder DaVinci Resolve**
-   - Unduh [`LUT_Pack_Rec709.rar`](LUT_Pack_Rec709.rar) dan/atau [`LUT_Pack_2_Rec709.rar`](LUT_Pack_2_Rec709.rar), lalu ekstrak menggunakan WinRAR / 7-Zip untuk mendapatkan folder `LUT_Pack_Rec709/` dan `LUT_Pack_2_Rec709/`.
+   - Unduh [`Lancea_LUT_Pack_Rec709.rar`](Lancea_LUT_Pack_Rec709.rar) dan/atau [`Lancea_LUT_Pack_2_Rec709.rar`](Lancea_LUT_Pack_2_Rec709.rar), lalu ekstrak menggunakan WinRAR / 7-Zip untuk mendapatkan folder `Lancea_LUT_Pack_Rec709/` dan `Lancea_LUT_Pack_2_Rec709/`.
    - Di DaVinci Resolve, buka **Project Settings > Color Management > Lookup Tables**, lalu klik **Open LUT Folder**.
-   - Salin folder `LUT_Pack_Rec709` dan `LUT_Pack_2_Rec709` ke dalam folder LUT Resolve tersebut.
+   - Salin folder `Lancea_LUT_Pack_Rec709` dan `Lancea_LUT_Pack_2_Rec709` ke dalam folder LUT Resolve tersebut.
    - Kembali ke jendela Project Settings dan klik **Update Lists**, lalu **Save**.
 
 2. **Atur Color Management Project**
@@ -369,7 +369,7 @@ flowchart LR
 
 4. **Terapkan Look LUT Setelah CST Out**
    - Buat serial node baru (`Alt + S` / `Option + S`) tepat di kanan node CST Out (atau setelah node fine balance).
-   - Klik kanan node tersebut > **LUTs** > pilih folder `LUT_Pack_Rec709` atau `LUT_Pack_2_Rec709` dan file `.cube` yang diinginkan.
+   - Klik kanan node tersebut > **LUTs** > pilih folder `Lancea_LUT_Pack_Rec709` atau `Lancea_LUT_Pack_2_Rec709` dan file `Lancea_*Rec709.cube` yang diinginkan.
 
 5. **Sesuaikan Intensitas & Finishing**
    - Jika tampilan terlalu kuat, buka panel **Key** di bawah viewer lalu turunkan **Key Output Gain** (misalnya ke `0.60`), atau ganti file ke varian `02_Soft`.
@@ -386,32 +386,32 @@ Panduan ini berlaku untuk **Adobe Lightroom Mobile** di **Android** maupun **iOS
 
 ```mermaid
 flowchart LR
-    A["Unduh & Ekstrak LUT_Pack_LightRoomMobile.rar"] --> B["Pilih ZIP di 00_IMPORT_SEKALIGUS_ZIP atau File .xmp"]
+    A["Unduh & Ekstrak Lancea_LUT_Pack_LightRoomMobile.rar"] --> B["Pilih ZIP di 00_IMPORT_SEKALIGUS_ZIP atau File .xmp"]
     B --> C["Lightroom Mobile: Presets > Yours > ⋯ > Import Presets"]
-    C --> D["Buka User Presets, Pilih Preset & Atur Amount"]
+    C --> D["Buka User Presets, Pilih Preset Lancea_* & Atur Amount"]
     D --> E["Sesuaikan Exposure/WB & Tambah Grain/Vignette"]
 ```
 
 ### A. Langkah Pemasangan (Import Preset ke Lightroom Mobile)
 
 1. **Unduh & Ekstrak Arsip**
-   - Unduh [`LUT_Pack_LightRoomMobile.rar`](LUT_Pack_LightRoomMobile.rar) (**355 KB**) ke HP atau PC kamu, lalu ekstrak:
+   - Unduh [`Lancea_LUT_Pack_LightRoomMobile.rar`](Lancea_LUT_Pack_LightRoomMobile.rar) (**366 KB**) ke HP atau PC kamu, lalu ekstrak:
      - **Android:** Gunakan aplikasi **RAR** atau **ZArchiver**.
      - **iOS / iPadOS:** Gunakan aplikasi **iZip**, **Documents**, atau ekstrak di PC/Mac lalu kirim ke aplikasi **Files**.
      - **Windows / macOS:** Gunakan **WinRAR**, **7-Zip**, atau **The Unarchiver**.
 
 2. **Metode 1 — Import Sekaligus via File `.zip` Siap Pakai (Paling Cepat & Disarankan)**
-   Di dalam hasil ekstrak sudah tersedia folder **`00_IMPORT_SEKALIGUS_ZIP/`** berisi dua file `.zip` siap impor (`LUT_Pack_1_Rec709_ALL.zip` dan `LUT_Pack_2_Rec709_ALL.zip`):
+   Di dalam hasil ekstrak sudah tersedia folder **`00_IMPORT_SEKALIGUS_ZIP/`** berisi dua file `.zip` siap impor (`Lancea_LUT_Pack_1_Rec709_ALL.zip` dan `Lancea_LUT_Pack_2_Rec709_ALL.zip`):
    - Buka aplikasi **Adobe Lightroom Mobile** dan buka satu foto apa saja (JPG atau RAW) di ruang edit.
    - Geser toolbar bawah ke menu **Presets** (*Preset*, ikon dua lingkaran bertumpuk).
    - Pilih tab **Yours** (*Milik Anda*), ketuk ikon titik tiga **`⋯`** di pojok kanan atas panel Preset > pilih **Import Presets** (*Impor Preset*).
-   - Masuk ke folder `Lance_LUT_Pack_LightRoomMobile/00_IMPORT_SEKALIGUS_ZIP/`, lalu pilih **`LUT_Pack_1_Rec709_ALL.zip`** atau **`LUT_Pack_2_Rec709_ALL.zip`**.
-   - Seluruh preset akan langsung masuk dan tampil di dalam daftar **User Presets** (*Preset Pengguna*) terurut rapi sesuai nama look (misal `Kodachrome64_01_Standard`, `Portra400_01_Standard`, `Warm_Latte_709`, dst.).
+   - Masuk ke folder `Lancea_LUT_Pack_LightRoomMobile/00_IMPORT_SEKALIGUS_ZIP/`, lalu pilih **`Lancea_LUT_Pack_1_Rec709_ALL.zip`** atau **`Lancea_LUT_Pack_2_Rec709_ALL.zip`**.
+   - Seluruh preset akan langsung masuk dan tampil di dalam daftar **User Presets** (*Preset Pengguna*) terurut rapi dengan awalan `Lancea_` (misal `Lancea_Kodachrome64_01_Standard`, `Lancea_Portra400_01_Standard`, `Lancea_Warm_Latte`, dst.).
 
 3. **Metode 2 — Import File `.xmp` Pilihan Secara Langsung (Per Kategori)**
    - Buka foto di **Lightroom Mobile** > menu **Presets** > tab **Yours** > ketuk **`⋯`** > **Import Presets**.
-   - Masuk ke folder kategori yang diinginkan di `Lance_LUT_Pack_LightRoomMobile/LUT_Pack_1_Rec709/<kategori>/` atau `LUT_Pack_2_Rec709/<kategori>/`.
-   - Pilih satu atau beberapa file **`.xmp`** sekaligus > ketuk **Select / Open**.
+   - Masuk ke folder kategori yang diinginkan di `Lancea_LUT_Pack_LightRoomMobile/Lancea_LUT_Pack_1_Rec709/<kategori>/` atau `Lancea_LUT_Pack_2_Rec709/<kategori>/`.
+   - Pilih satu atau beberapa file **`Lancea_*.xmp`** sekaligus > ketuk **Select / Open**.
    - Buka grup **User Presets** di tab **Yours** untuk melihat dan memakai preset yang baru diimpor *(tips: kamu bisa menekan lama / mengetuk `⋯` di samping preset untuk memindahkannya ke grup folder kustom buatanmu sendiri di Lightroom Mobile)*.
 
 ### B. Cara Pengaplikasian & Tips Grading di Lightroom Mobile
@@ -421,7 +421,7 @@ flowchart LR
 
 2. **Terapkan Preset dari *User Presets* & Atur Intensitas**
    - Buka foto > menu **Presets** > tab **Yours** > buka **User Presets**.
-   - Ketuk nama preset (misalnya `Portra400_01_Standard` atau `Warm_Latte_709`) untuk melihat perubahan warna secara langsung.
+   - Ketuk nama preset (misalnya `Lancea_Portra400_01_Standard` atau `Lancea_Warm_Latte`) untuk melihat perubahan warna secara langsung.
    - Bila versi Lightroom Mobile kamu mendukung slider intensitas preset, **ketuk sekali lagi pada preset yang aktif** untuk menyesuaikan kekuatan efeknya, atau pilih varian `02_Soft` (lebih lembut) / `03_Strong` (lebih kuat) pada seri Pack 1.
    - Ketuk tanda centang **`✓`** untuk menerapkan preset.
 
@@ -443,7 +443,7 @@ flowchart LR
 
 ```text
 LUT-agent-skill/
-├── .gitignore                              # Mengabaikan folder hasil ekstrak LUT pack (termasuk Lance_LUT_Pack_LightRoomMobile)
+├── .gitignore                              # Mengabaikan folder hasil ekstrak Lancea_LUT_Pack_*
 ├── README.md
 ├── Preview/                                # Sample showcase Before/After + kurva warna Top 5 Editor's Picks
 │   ├── 01_Kodak_Portra_400.jpg
@@ -451,9 +451,9 @@ LUT-agent-skill/
 │   ├── 03_Fujifilm_Classic_Negative.jpg
 │   ├── 04_Hollywood_Teal_Orange.jpg
 │   └── 05_Cozy_Cafe_Warm_Latte.jpg
-├── LUT_Pack_Rec709.rar                     # Arsip RAR5 Pack 1 untuk DaVinci Resolve (48.6 MB, 143 file .cube)
-├── LUT_Pack_2_Rec709.rar                   # Arsip RAR5 Pack 2 untuk DaVinci Resolve (34.7 MB, 101 file .cube)
-├── LUT_Pack_LightRoomMobile.rar            # Arsip RAR5 Preset Lightroom Mobile (355 KB, 244 file .xmp + 2 bulk .zip)
+├── Lancea_LUT_Pack_Rec709.rar              # Arsip RAR5 Pack 1 untuk DaVinci Resolve (48.5 MB, 143 file Lancea_*Rec709.cube)
+├── Lancea_LUT_Pack_2_Rec709.rar            # Arsip RAR5 Pack 2 untuk DaVinci Resolve (34.9 MB, 101 file Lancea_*Rec709.cube)
+├── Lancea_LUT_Pack_LightRoomMobile.rar     # Arsip RAR5 Preset Lightroom Mobile (366 KB, 244 file Lancea_*.xmp + 2 bulk .zip)
 └── creative-lut-rec709/                    # Agent skill & generator Node.js
     ├── SKILL.md
     ├── PACK_README.md
