@@ -13,7 +13,59 @@ Repository ini berisi agent skill `creative-lut-rec709` untuk membuat, memodifik
 ![Made by](https://img.shields.io/badge/Made%20by-Lancea-4f46e5?style=flat-square)
 ![AI Agent](https://img.shields.io/badge/AI%20Agent-Gemini-2563eb?style=flat-square)
 
-[Tentang Skill](#tentang-skill) · [Kegunaan Skill](#kegunaan-skill) · [Instalasi Skill](#instalasi-skill) · [Tentang LUT Pack](#tentang-lut-pack) · [Pack 1: LUT_Pack_Rec709](#pack-1-lut_pack_rec709) · [Pack 2: LUT_Pack_2_Rec709](#pack-2-lut_pack_2_rec709) · [Pack 3: LUT_Pack_LightRoomMobile](#pack-3-lut_pack_lightroommobile) · [Cara Pasang di DaVinci Resolve](#cara-pasang-di-davinci-resolve-after-cst-out) · [Cara Pasang & Aplikasi di Lightroom Mobile](#cara-pasang--aplikasi-di-lightroom-mobile) · [Credits](#credits)
+[Visual Showcase (Top 5 Picks)](#visual-showcase--top-5-editors-picks) · [Tentang Skill](#tentang-skill) · [Kegunaan Skill](#kegunaan-skill) · [Instalasi Skill](#instalasi-skill) · [Tentang LUT Pack](#tentang-lut-pack) · [Pack 1: LUT_Pack_Rec709](#pack-1-lut_pack_rec709) · [Pack 2: LUT_Pack_2_Rec709](#pack-2-lut_pack_2_rec709) · [Pack 3: LUT_Pack_LightRoomMobile](#pack-3-lut_pack_lightroommobile) · [Cara Pasang di DaVinci Resolve](#cara-pasang-di-davinci-resolve-after-cst-out) · [Cara Pasang & Aplikasi di Lightroom Mobile](#cara-pasang--aplikasi-di-lightroom-mobile) · [Credits](#credits)
+
+---
+
+## Visual Showcase — Top 5 Editor's Picks
+
+Ingin melihat langsung bagaimana koleksi **244 LUT & Preset** ini mengubah foto maupun footage standar kamu? Berikut adalah **5 LUT unggulan pilihan (*Editor's Picks*)** yang dirender secara matematis **100% murni menggunakan interpolasi tetrahedral 3D LUT** langsung dari file `.cube` / `.xmp` di repositori ini — lengkap dengan pembacaan **kurva respons RGB & Luma** serta **pergeseran 8 zona warna** tanpa manipulasi tambahan.
+
+> [!TIP]
+> Seluruh tampilan di bawah ini siap kamu pakai hari ini juga, baik sebagai node **3D LUT (`.cube`) di DaVinci Resolve / Premiere / Final Cut** maupun sebagai **Preset satu-klik (`.xmp`) di Adobe Lightroom Mobile (Android & iOS gratis)** — [**Langsung Unduh Paketnya di Sini ↓**](#tentang-lut-pack)
+
+### 1. Kodak Portra 400 — *Natural Peach Skin & Olive Foliage*
+*Pilihan utama untuk portrait, wedding, dan editorial outdoor.* Mengangkat kehangatan kulit ke rona *peach* yang lembut dan sehat, menahan *highlight* pakaian putih maupun awan agar tidak *clipping*, serta menggeser hijau dedaunan yang mencolok menjadi hijau *olive-sage* organik khas seluloid analog Kodak.
+
+![Top Pick 01 - Kodak Portra 400](Preview/01_Kodak_Portra_400.jpg)
+
+---
+
+### 2. Kodachrome 64 — *Iconic Slide Contrast & Deep Cobalt Sky*
+*Legenda film slide dokumenter untuk travel, otomotif, dan lanskap cerah.* Menghadirkan kontras padat dengan *black point* tajam (`0.2%`), memancarkan warna primer merah *crimson* dan kuning keemasan yang kaya tanpa pecah, serta memperdalam warna langit menjadi biru *cobalt* klasik.
+
+![Top Pick 02 - Kodachrome 64](Preview/02_Kodachrome_64.jpg)
+
+---
+
+### 3. Fujifilm Classic Negative — *Punchy Street Documentary*
+*Karakter film jalanan modern paling ikonik dari seri simulasi Fujifilm.* Memadukan separasi warna *amber-red* hangat pada subjek dengan bayangan dingin bernuansa *indigo-cyan*, menciptakan kedalaman cerita instan pada foto jalanan, arsitektur kota, dan momen harian.
+
+![Top Pick 03 - Fujifilm Classic Negative](Preview/03_Fujifilm_Classic_Negative.jpg)
+
+---
+
+### 4. Hollywood Blockbuster — *Cinematic Teal & Golden Amber*
+*Tampilan layar lebar untuk video naratif, B-roll malam, dan potret dramatis.* Mendorong bayangan kota ke arah *deep cyan-teal* yang bersih sembari menjaga garis warna kulit (*skin-tone line*) dan cahaya lampu tetap hangat keemasan dengan *highlight roll-off* sinematik yang mulus.
+
+![Top Pick 04 - Hollywood Blockbuster Teal and Amber](Preview/04_Hollywood_Teal_Orange.jpg)
+
+---
+
+### 5. Cozy Cafe: Warm Latte — *Creamy Matte Lifestyle Aesthetic*
+*Favorit kreator Lightroom Mobile, Instagram, dan Reels.* Mengangkat *black point* menjadi *mocha matte* lembut (`7.1% luma`) dengan balutan warna karamel-krem hangat pada kayu, kopi, dan cahaya jendela — membuat foto kafe, kuliner, maupun *daily aesthetic* langsung terasa hangat dalam sekali sentuh.
+
+![Top Pick 05 - Cozy Cafe Warm Latte](Preview/05_Cozy_Cafe_Warm_Latte.jpg)
+
+| # | Top Pick Look | Karakter Utama | File DaVinci Resolve (`.cube`) | Grup & Preset Lightroom Mobile (`.xmp`) |
+| :---: | :--- | :--- | :--- | :--- |
+| **01** | **Kodak Portra 400** | Peach skin lembut, highlight pastel, hijau olive | `LUT_Pack_Rec709/03_Portra_400/Portra400_01_Standard.cube` | `P1 - 03 Portra 400` → `Portra400_01_Standard.xmp` |
+| **02** | **Kodachrome 64** | Kontras slide padat, merah/kuning kuat, langit cobalt | `LUT_Pack_Rec709/01_Kodachrome_64/Kodachrome64_01_Standard.cube` | `P1 - 01 Kodachrome 64` → `Kodachrome64_01_Standard.xmp` |
+| **03** | **Fujifilm Classic Neg** | Kontras street tegas, amber hangat & shadow cyan | `LUT_Pack_Rec709/23_Fujifilm_Simulations/Fujifilm_05_Classic_Negative.cube` | `P1 - 23 Fujifilm Simulations` → `Fujifilm_05_Classic_Negative.xmp` |
+| **04** | **Hollywood Blockbuster** | Split-tone teal & golden amber, skin-tone aman | `LUT_Pack_Rec709/15_Hollywood/Hollywood_04_Action_Blockbuster.cube` | `P1 - 15 Hollywood` → `Hollywood_04_Action_Blockbuster.xmp` |
+| **05** | **Cozy Cafe: Warm Latte** | Lifted mocha matte, krem karamel hangat | `LUT_Pack_2_Rec709/06_Cozy_Cafe/Warm_Latte_709.cube` | `P2 - 06 Cozy Cafe` → `Warm_Latte_709.xmp` |
+
+> **Masih ada 239 variasi warna lainnya!** Kelima sampel di atas baru sebagian kecil dari total **244 LUT & Preset** (mulai dari *Portra 800*, *Velvia*, *Eterna*, *Dazzcam CCD*, *Digicam Y2K*, *Moody Aqua*, *Cine Netflix*, hingga *35 koleksi ThreadLUT*) yang bisa langsung kamu unduh di bagian [**Tentang LUT Pack**](#tentang-lut-pack).
 
 ---
 
@@ -401,6 +453,12 @@ flowchart LR
 LUT-agent-skill/
 ├── .gitignore                              # Mengabaikan folder hasil ekstrak LUT_Pack_Rec709, LUT_Pack_2_Rec709 & LUT_Pack_LightRoomMobile
 ├── README.md
+├── Preview/                                # Sample showcase Before/After + kurva warna Top 5 Editor's Picks
+│   ├── 01_Kodak_Portra_400.jpg
+│   ├── 02_Kodachrome_64.jpg
+│   ├── 03_Fujifilm_Classic_Negative.jpg
+│   ├── 04_Hollywood_Teal_Orange.jpg
+│   └── 05_Cozy_Cafe_Warm_Latte.jpg
 ├── LUT_Pack_Rec709.rar                     # Arsip RAR5 Pack 1 untuk DaVinci Resolve (48.6 MB, 143 file .cube)
 ├── LUT_Pack_2_Rec709.rar                   # Arsip RAR5 Pack 2 untuk DaVinci Resolve (34.7 MB, 101 file .cube)
 ├── LUT_Pack_LightRoomMobile.rar            # Arsip RAR5 Preset Lightroom Mobile (43.6 MB, 244 file .xmp)
